@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Procureon Global — Structured Cross-Border Trade & Sourcing</title>
+<title>Procureon Global — Cross-Border Trade, Sourcing & Ship Provisions</title>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -13,7 +13,7 @@
     --black: #0A0A0A;
     --gold: #E3A93B;
     --white: #F4F6F8;
-    --muted: #7A93A8;
+    --muted: #8FA6BA;
     --border: rgba(227,169,59,0.18);
     --glass: rgba(15,43,70,0.55);
   }
@@ -21,23 +21,26 @@
   html { scroll-behavior: smooth; }
 
   body {
-  font-family: 'Inter', sans-serif;
-  background: url('assets/bg1.png') no-repeat center center fixed;
-  background-size: cover;
-  color: var(--white);
-  overflow-x: hidden;
-}
+    font-family: 'Inter', sans-serif;
+    background-color: #08121e;
+    background-image: url('assets/bg1.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+    background-size: cover;
+    color: var(--white);
+    overflow-x: hidden;
+  }
 
-/* DARK OVERLAY FOR READABILITY */
-body::before {
-  content: "";
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(10, 14, 30, 0.75);
-  z-index: -1;
+  body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(8, 16, 28, 0.88) 0%, rgba(10, 14, 30, 0.82) 100%);
+    z-index: -1;
   }
 
   h1, h2, h3, h4, h5 { font-family: 'Montserrat', sans-serif; }
@@ -48,9 +51,9 @@ body::before {
     display: flex; align-items: center; justify-content: space-between;
     padding: 0 5vw;
     height: 72px;
-    background: rgba(10,10,10,0.65);
+    background: rgba(10,10,10,0.82);
     backdrop-filter: blur(14px);
-    border-bottom: 1px solid rgba(227,169,59,0.1);
+    border-bottom: 1px solid rgba(227,169,59,0.12);
     transition: background 0.3s;
   }
 
@@ -65,10 +68,10 @@ body::before {
   .nav-logo span { color: var(--gold); }
 
   .nav-links {
-    display: flex; gap: 2.4rem; list-style: none;
+    display: flex; gap: 2rem; list-style: none;
   }
   .nav-links a {
-    font-size: 0.78rem;
+    font-size: 0.76rem;
     font-weight: 500;
     letter-spacing: 0.12em;
     text-transform: uppercase;
@@ -77,6 +80,36 @@ body::before {
     transition: color 0.2s;
   }
   .nav-links a:hover { color: var(--gold); }
+
+  .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .lang-toggle {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid var(--border);
+    background: rgba(15,43,70,0.45);
+    overflow: hidden;
+  }
+  .lang-btn {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    padding: 0.42rem 0.65rem;
+    background: transparent;
+    color: var(--muted);
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .lang-btn.active {
+    background: var(--gold);
+    color: var(--black);
+  }
 
   .nav-cta {
     font-family: 'Montserrat', sans-serif;
@@ -87,7 +120,7 @@ body::before {
     color: var(--black);
     background: var(--gold);
     border: none;
-    padding: 0.55rem 1.4rem;
+    padding: 0.55rem 1.3rem;
     cursor: pointer;
     text-decoration: none;
     transition: opacity 0.2s;
@@ -123,18 +156,18 @@ body::before {
   }
   .hero-orb-1 {
     width: 520px; height: 520px;
-    background: rgba(227,169,59,0.07);
+    background: rgba(227,169,59,0.08);
     top: -120px; right: -80px;
   }
   .hero-orb-2 {
     width: 360px; height: 360px;
-    background: rgba(15,43,70,0.6);
+    background: rgba(15,43,70,0.65);
     bottom: -60px; left: 10%;
   }
 
   .hero-content {
     position: relative; z-index: 2;
-    max-width: 760px;
+    max-width: 840px;
   }
 
   .hero-eyebrow {
@@ -144,7 +177,7 @@ body::before {
     letter-spacing: 0.2em;
     text-transform: uppercase;
     color: var(--gold);
-    margin-bottom: 2rem;
+    margin-bottom: 1.8rem;
     opacity: 0; animation: fadeUp 0.7s 0.2s forwards;
   }
   .hero-eyebrow::before {
@@ -153,9 +186,9 @@ body::before {
   }
 
   .hero-h1 {
-    font-size: clamp(2.4rem, 5vw, 4.2rem);
+    font-size: clamp(2.3rem, 5vw, 4.1rem);
     font-weight: 800;
-    line-height: 1.1;
+    line-height: 1.12;
     letter-spacing: -0.02em;
     color: var(--white);
     margin-bottom: 1.5rem;
@@ -171,8 +204,8 @@ body::before {
     font-weight: 300;
     line-height: 1.75;
     color: var(--muted);
-    max-width: 560px;
-    margin-bottom: 3rem;
+    max-width: 640px;
+    margin-bottom: 2.8rem;
     opacity: 0; animation: fadeUp 0.7s 0.6s forwards;
   }
 
@@ -185,15 +218,17 @@ body::before {
     font-family: 'Montserrat', sans-serif;
     font-size: 0.75rem;
     font-weight: 700;
-    letter-spacing: 0.16em;
+    letter-spacing: 0.14em;
     text-transform: uppercase;
     color: var(--black);
     background: var(--gold);
     border: none;
-    padding: 1rem 2.2rem;
+    padding: 1rem 2rem;
     cursor: pointer;
     text-decoration: none;
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
     transition: opacity 0.2s, transform 0.2s;
   }
   .btn-primary:hover { opacity: 0.88; transform: translateY(-1px); }
@@ -202,23 +237,26 @@ body::before {
     font-family: 'Montserrat', sans-serif;
     font-size: 0.75rem;
     font-weight: 600;
-    letter-spacing: 0.16em;
+    letter-spacing: 0.14em;
     text-transform: uppercase;
     color: var(--white);
     background: transparent;
     border: 1px solid rgba(244,246,248,0.3);
-    padding: 1rem 2.2rem;
+    padding: 1rem 2rem;
     cursor: pointer;
     text-decoration: none;
-    display: inline-block;
-    transition: border-color 0.2s, color 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    transition: border-color 0.2s, color 0.2s, background 0.2s;
   }
-  .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold); background: rgba(227,169,59,0.06); }
+  .btn-outline svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 1.8; }
 
   .hero-stats {
-    display: flex; gap: 3rem; margin-top: 5rem;
+    display: flex; gap: 3rem; margin-top: 4.5rem;
     padding-top: 2.5rem;
-    border-top: 1px solid rgba(244,246,248,0.08);
+    border-top: 1px solid rgba(244,246,248,0.1);
     opacity: 0; animation: fadeUp 0.7s 1s forwards;
     flex-wrap: wrap;
   }
@@ -232,7 +270,7 @@ body::before {
   }
   .hero-stat-val {
     font-family: 'Montserrat', sans-serif;
-    font-size: 1.5rem;
+    font-size: 1.45rem;
     font-weight: 700;
     color: var(--gold);
   }
@@ -267,30 +305,29 @@ body::before {
     font-weight: 300;
     line-height: 1.8;
     color: var(--muted);
-    max-width: 620px;
+    max-width: 680px;
   }
 
   /* ─── ABOUT ─────────────────────────────────────────── */
-#about {
-  position: relative;   /* VERY IMPORTANT */
-  background: transparent;
-  backdrop-filter: blur(6px);
-}
+  #about {
+    position: relative;
+    background: transparent;
+    backdrop-filter: blur(6px);
+  }
 
-#about::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  right: 0;
-  width: 420px;
-  height: 420px;
-  background: radial-gradient(circle, rgba(227,169,59,0.06) 0%, transparent 70%);
-  pointer-events: none;
-}
+  #about::before {
+    content: '';
+    position: absolute;
+    top: 0; right: 0;
+    width: 420px; height: 420px;
+    background: radial-gradient(circle, rgba(227,169,59,0.06) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
   .about-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 5rem;
+    gap: 4.5rem;
     align-items: center;
     margin-top: 3rem;
   }
@@ -304,10 +341,9 @@ body::before {
     padding: 1.5rem;
     border: 1px solid var(--border);
     background: rgba(15,43,70,0.35);
-    position: relative;
     transition: border-color 0.3s;
   }
-  .about-pillar:hover { border-color: rgba(227,169,59,0.4); }
+  .about-pillar:hover { border-color: rgba(227,169,59,0.45); }
 
   .pillar-num {
     font-family: 'Montserrat', sans-serif;
@@ -325,7 +361,6 @@ body::before {
     font-weight: 600;
     color: var(--white);
     margin-bottom: 0.45rem;
-    letter-spacing: 0.02em;
   }
 
   .pillar-text {
@@ -335,30 +370,31 @@ body::before {
     font-weight: 300;
   }
 
-  /* ─── WHAT WE DO ────────────────────────────────────── */
   /* ─── SERVICES ─────────────────────────────────────────── */
-#services {
-  position: relative;
-  background: transparent;
-  backdrop-filter: blur(6px);
-}
+  #services {
+    position: relative;
+    background: transparent;
+    backdrop-filter: blur(6px);
+  }
 
-.services-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.5px;
-  margin-top: 4rem;
-  background: rgba(227,169,59,0.12);
-}
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5px;
+    margin-top: 3.5rem;
+    background: rgba(227,169,59,0.15);
+    border: 1px solid rgba(227,169,59,0.15);
+  }
 
   .service-card {
-    background: rgba(10,10,10,0.5);
+    background: rgba(10,14,24,0.82);
     backdrop-filter: blur(8px);
+    padding: 2.6rem 2.2rem;
     position: relative;
     overflow: hidden;
     transition: background 0.3s;
   }
-  .service-card:hover { background: #111; }
+  .service-card:hover { background: rgba(15, 32, 52, 0.92); }
 
   .service-card::before {
     content: '';
@@ -369,21 +405,32 @@ body::before {
   }
   .service-card:hover::before { height: 100%; }
 
+  .service-tag {
+    display: inline-block;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.62rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.2rem;
+    opacity: 0.85;
+  }
+
   .service-icon {
     width: 48px; height: 48px;
     border: 1px solid var(--border);
     display: flex; align-items: center; justify-content: center;
-    margin-bottom: 1.8rem;
+    margin-bottom: 1.4rem;
+    background: rgba(227,169,59,0.06);
   }
-
   .service-icon svg { width: 20px; height: 20px; stroke: var(--gold); fill: none; stroke-width: 1.5; }
 
   .service-title {
     font-size: 1rem;
     font-weight: 700;
     color: var(--white);
-    margin-bottom: 1rem;
-    letter-spacing: 0.01em;
+    margin-bottom: 0.9rem;
   }
 
   .service-text {
@@ -393,28 +440,80 @@ body::before {
     font-weight: 300;
   }
 
-  /* ─── CATEGORIES ─────────────────────────────────────────── */
-#categories {
-  position: relative;
-  background: transparent;
-  backdrop-filter: blur(6px);
-}
+  .maritime-banner {
+    margin-top: 3rem;
+    padding: 2rem 2.5rem;
+    border: 1px solid var(--border);
+    background: rgba(15,43,70,0.35);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    flex-wrap: wrap;
+  }
+  .maritime-banner-text h4 {
+    font-size: 0.95rem;
+    color: var(--gold);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 0.4rem;
+  }
+  .maritime-banner-text p {
+    font-size: 0.85rem;
+    color: var(--muted);
+    font-weight: 300;
+    max-width: 680px;
+    line-height: 1.65;
+  }
 
-.categories-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.5rem;
-  margin-top: 3.5rem;
-}
+  /* ─── PRODUCTS ─────────────────────────────────────────── */
+  #products {
+    position: relative;
+    background: transparent;
+    backdrop-filter: blur(6px);
+  }
+
+  .filter-bar {
+    display: flex;
+    gap: 0.8rem;
+    margin-top: 2.5rem;
+    flex-wrap: wrap;
+  }
+
+  .filter-btn {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    background: rgba(15,43,70,0.3);
+    border: 1px solid var(--border);
+    padding: 0.65rem 1.4rem;
+    cursor: pointer;
+    transition: all 0.25s;
+  }
+  .filter-btn:hover, .filter-btn.active {
+    color: var(--black);
+    background: var(--gold);
+    border-color: var(--gold);
+  }
+
+  .categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+  }
 
   .category-card {
     border: 1px solid var(--border);
-    padding: 3rem 2rem;
-    text-align: center;
+    padding: 2.4rem 2rem;
+    text-align: left;
     position: relative;
     overflow: hidden;
     transition: border-color 0.3s, transform 0.3s;
-    background: rgba(10,10,10,0.5);
+    background: rgba(10,14,24,0.68);
   }
   .category-card:hover { border-color: var(--gold); transform: translateY(-4px); }
 
@@ -425,19 +524,37 @@ body::before {
     transform: scaleX(0); transition: transform 0.3s;
   }
   .category-card:hover::after { transform: scaleX(1); }
+  .category-card.hidden { display: none; }
+
+  .category-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1.4rem;
+  }
 
   .category-icon {
-    width: 56px; height: 56px;
+    width: 48px; height: 48px;
     background: rgba(227,169,59,0.1);
     border: 1px solid rgba(227,169,59,0.25);
     display: flex; align-items: center; justify-content: center;
-    margin: 0 auto 1.8rem;
   }
   .category-icon svg { width: 22px; height: 22px; stroke: var(--gold); fill: none; stroke-width: 1.5; }
 
+  .category-badge {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.6rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold);
+    border: 1px solid rgba(227,169,59,0.3);
+    padding: 0.25rem 0.6rem;
+  }
+
   .category-name {
     font-family: 'Montserrat', sans-serif;
-    font-size: 0.92rem;
+    font-size: 0.94rem;
     font-weight: 700;
     color: var(--white);
     letter-spacing: 0.04em;
@@ -446,25 +563,48 @@ body::before {
   }
 
   .category-desc {
-    font-size: 0.82rem;
+    font-size: 0.83rem;
     color: var(--muted);
     line-height: 1.7;
     font-weight: 300;
+    margin-bottom: 1.2rem;
+  }
+
+  .category-items {
+    list-style: none;
+    border-top: 1px solid rgba(244,246,248,0.08);
+    padding-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+  .category-items li {
+    font-size: 0.78rem;
+    color: var(--white);
+    font-weight: 300;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .category-items li::before {
+    content: '▪';
+    color: var(--gold);
+    font-size: 0.7rem;
   }
 
   /* ─── PROCESS ───────────────────────────────────────── */
-#process {
-  position: relative;
-  background: transparent;
-  backdrop-filter: blur(6px);
-}
+  #process {
+    position: relative;
+    background: transparent;
+    backdrop-filter: blur(6px);
+  }
 
-.process-steps {
-  display: flex;
-  gap: 0;
-  margin-top: 4rem;
-  position: relative;
-}
+  .process-steps {
+    display: flex;
+    gap: 0;
+    margin-top: 4rem;
+    position: relative;
+  }
   .process-steps::before {
     content: '';
     position: absolute; top: 28px; left: 0; right: 0;
@@ -474,7 +614,7 @@ body::before {
 
   .process-step {
     flex: 1;
-    padding: 0 1.5rem;
+    padding: 0 1.4rem;
     position: relative;
     z-index: 1;
     text-align: center;
@@ -508,7 +648,6 @@ body::before {
     font-weight: 700;
     color: var(--white);
     margin-bottom: 0.6rem;
-    letter-spacing: 0.03em;
   }
 
   .step-text {
@@ -518,24 +657,23 @@ body::before {
     font-weight: 300;
   }
 
- /* ─── TESTIMONIALS ──────────────────────────────────── */
-#testimonials {
-  position: relative;
-  background: transparent;
-  backdrop-filter: blur(6px);
-}
+  /* ─── TESTIMONIALS ──────────────────────────────────── */
+  #testimonials {
+    position: relative;
+    background: transparent;
+    backdrop-filter: blur(6px);
+  }
 
-.testimonials-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.5rem;
-  margin-top: 3.5rem;
-}
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 3.5rem;
+  }
   .testimonial-card {
     border: 1px solid var(--border);
     padding: 2.5rem;
-    background: rgba(15,43,70,0.2);
-    position: relative;
+    background: rgba(15,43,70,0.25);
     transition: border-color 0.3s;
   }
   .testimonial-card:hover { border-color: rgba(227,169,59,0.35); }
@@ -544,7 +682,7 @@ body::before {
     font-family: 'Montserrat', sans-serif;
     font-size: 3.5rem;
     line-height: 1;
-    color: rgba(227,169,59,0.2);
+    color: rgba(227,169,59,0.25);
     font-weight: 800;
     margin-bottom: 1rem;
     display: block;
@@ -572,20 +710,20 @@ body::before {
     text-transform: uppercase;
   }
 
- /* ─── BUSINESS MODEL ────────────────────────────────── */
-#model {
-  position: relative;
-  background: transparent;
-  backdrop-filter: blur(6px);
-}
+  /* ─── BUSINESS MODEL ────────────────────────────────── */
+  #model {
+    position: relative;
+    background: transparent;
+    backdrop-filter: blur(6px);
+  }
 
-.model-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 5rem;
-  align-items: center;
-  margin-top: 3rem;
-}
+  .model-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+    margin-top: 3rem;
+  }
   .model-points {
     display: flex; flex-direction: column; gap: 1rem;
     margin-top: 2rem;
@@ -594,7 +732,7 @@ body::before {
   .model-point {
     display: flex; align-items: flex-start; gap: 1rem;
     padding: 1.2rem 1.5rem;
-    background: rgba(10,10,10,0.4);
+    background: rgba(10,10,10,0.45);
     border-left: 2px solid var(--gold);
   }
 
@@ -614,14 +752,10 @@ body::before {
     margin-bottom: 0.25rem;
   }
 
-  .model-visual {
-    position: relative;
-  }
-
   .model-badge {
     border: 1px solid var(--border);
     padding: 2.5rem;
-    background: rgba(10,10,10,0.5);
+    background: rgba(10,10,10,0.55);
     text-align: center;
   }
 
@@ -639,29 +773,27 @@ body::before {
     font-size: 0.92rem;
     font-weight: 300;
     color: var(--muted);
-    line-height: 2.2;
+    line-height: 2.1;
     border-top: 1px solid var(--border);
     padding-top: 1rem;
   }
-  .model-badge-line + .model-badge-line { border-top: 1px solid var(--border); padding-top: 1rem; margin-top: 0; }
+  .model-badge-line span { color: var(--white); font-weight: 500; }
 
-  .model-badge-line span { color: var(--white); font-weight: 400; }
+  /* ─── CONTACT ───────────────────────────────────────── */
+  #contact {
+    position: relative;
+    background: transparent;
+    backdrop-filter: blur(6px);
+  }
 
- /* ─── CONTACT ───────────────────────────────────────── */
-#contact {
-  position: relative;
-  background: transparent;
-  backdrop-filter: blur(6px);
-}
-
-.contact-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 6rem;
-  margin-top: 3rem;
-}
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    margin-top: 3rem;
+  }
   .contact-info {
-    display: flex; flex-direction: column; gap: 2rem;
+    display: flex; flex-direction: column; gap: 1.8rem;
   }
 
   .contact-detail {
@@ -680,6 +812,7 @@ body::before {
     font-size: 0.92rem;
     color: var(--white);
     font-weight: 300;
+    line-height: 1.6;
   }
 
   .contact-value a {
@@ -689,23 +822,29 @@ body::before {
   }
   .contact-value a:hover { color: var(--gold); }
 
+  .contact-actions-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.9rem;
+    margin-top: 0.4rem;
+  }
+
   .btn-whatsapp {
     display: inline-flex; align-items: center; gap: 0.7rem;
     font-family: 'Montserrat', sans-serif;
-    font-size: 0.75rem;
+    font-size: 0.74rem;
     font-weight: 600;
     letter-spacing: 0.1em;
     text-transform: uppercase;
     color: var(--white);
     background: #1a2f1e;
-    border: 1px solid rgba(37,211,102,0.3);
-    padding: 0.9rem 1.8rem;
+    border: 1px solid rgba(37,211,102,0.35);
+    padding: 0.9rem 1.5rem;
     cursor: pointer;
     text-decoration: none;
     transition: border-color 0.2s, background 0.2s;
   }
-  .btn-whatsapp:hover { border-color: rgba(37,211,102,0.7); background: #1f3824; }
-
+  .btn-whatsapp:hover { border-color: rgba(37,211,102,0.75); background: #1f3824; }
   .btn-whatsapp svg { width: 18px; height: 18px; fill: #25D366; }
 
   .contact-form {
@@ -726,9 +865,9 @@ body::before {
     color: var(--muted);
   }
 
-  .form-input, .form-textarea {
-    background: rgba(15,43,70,0.2);
-    border: 1px solid rgba(122,147,168,0.2);
+  .form-input, .form-select, .form-textarea {
+    background: rgba(15,43,70,0.28);
+    border: 1px solid rgba(122,147,168,0.25);
     color: var(--white);
     font-family: 'Inter', sans-serif;
     font-size: 0.88rem;
@@ -738,13 +877,17 @@ body::before {
     transition: border-color 0.2s;
     width: 100%;
   }
-  .form-input:focus, .form-textarea:focus { border-color: var(--gold); }
-  .form-input::placeholder, .form-textarea::placeholder { color: rgba(122,147,168,0.5); }
+  .form-select option {
+    background: #0F2B46;
+    color: var(--white);
+  }
+  .form-input:focus, .form-select:focus, .form-textarea:focus { border-color: var(--gold); }
+  .form-input::placeholder, .form-textarea::placeholder { color: rgba(143,166,186,0.55); }
   .form-textarea { resize: vertical; min-height: 120px; }
 
   /* ─── FOOTER ────────────────────────────────────────── */
   footer {
-    background: transparent;
+    background: rgba(8,12,20,0.78);
     backdrop-filter: blur(6px);
     border-top: 1px solid var(--border);
     padding: 3rem 5vw;
@@ -768,14 +911,14 @@ body::before {
     font-size: 0.78rem;
     font-weight: 400;
     color: var(--muted);
-    letter-spacing: 0.06em;
+    letter-spacing: 0.05em;
     font-style: italic;
   }
 
   .footer-copy {
     font-size: 0.72rem;
-    color: rgba(122,147,168,0.5);
-    letter-spacing: 0.06em;
+    color: rgba(143,166,186,0.6);
+    letter-spacing: 0.05em;
   }
 
   /* ─── ANIMATIONS ────────────────────────────────────── */
@@ -791,15 +934,27 @@ body::before {
   .fade-in.visible { opacity: 1; transform: translateY(0); }
 
   /* ─── RESPONSIVE ────────────────────────────────────── */
-  @media (max-width: 900px) {
+  @media (max-width: 960px) {
     .about-grid, .model-grid, .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
-    .services-grid, .categories-grid, .testimonials-grid { grid-template-columns: 1fr; }
+    .services-grid, .testimonials-grid { grid-template-columns: 1fr; }
     .process-steps { flex-direction: column; gap: 2rem; }
     .process-steps::before { display: none; }
     .process-step { padding: 0; text-align: left; display: flex; gap: 1.5rem; align-items: flex-start; }
     .step-dot { margin: 0; flex-shrink: 0; }
     .form-row { grid-template-columns: 1fr; }
-    .nav-links { display: none; }
+    .nav-links, .nav-cta { display: none; }
+    .nav-links.open {
+      display: flex;
+      flex-direction: column;
+      position: absolute;
+      top: 72px;
+      left: 0;
+      right: 0;
+      background: rgba(10,10,10,0.97);
+      padding: 1.5rem 5vw;
+      gap: 1.2rem;
+      border-bottom: 1px solid rgba(227,169,59,0.15);
+    }
     .hamburger { display: flex; }
     footer { flex-direction: column; text-align: center; }
   }
@@ -815,16 +970,22 @@ body::before {
 <!-- NAV -->
 <nav>
   <a class="nav-logo" href="#hero">Procureon <span>Global</span></a>
-  <ul class="nav-links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#services">Services</a></li>
-    <li><a href="#categories">Categories</a></li>
-    <li><a href="#process">Process</a></li>
-    <li><a href="#contact">Contact</a></li>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about" data-i18n="nav_about">About</a></li>
+    <li><a href="#services" data-i18n="nav_services">Services</a></li>
+    <li><a href="#products" data-i18n="nav_products">Products</a></li>
+    <li><a href="#process" data-i18n="nav_process">Process</a></li>
+    <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
   </ul>
-  <a class="nav-cta" href="#contact">Connect With Us</a>
-  <div class="hamburger" id="hamburger">
-    <span></span><span></span><span></span>
+  <div class="nav-right">
+    <div class="lang-toggle" role="group" aria-label="Language Switcher">
+      <button type="button" class="lang-btn active" data-lang="en">EN</button>
+      <button type="button" class="lang-btn" data-lang="vi">VI</button>
+    </div>
+    <a class="nav-cta" href="#contact" data-i18n="nav_cta">Connect With Us</a>
+    <div class="hamburger" id="hamburger" aria-label="Toggle Menu">
+      <span></span><span></span><span></span>
+    </div>
   </div>
 </nav>
 
@@ -834,30 +995,37 @@ body::before {
   <div class="hero-orb hero-orb-1"></div>
   <div class="hero-orb hero-orb-2"></div>
   <div class="hero-content">
-    <div class="hero-eyebrow">Procureon Global</div>
-    <h1 class="hero-h1">
-      Structured Cross-Border<br>
-      <em>Trade &amp; Sourcing</em>
+    <div class="hero-eyebrow" data-i18n="hero_eyebrow">Procureon Global Trade Services</div>
+    <h1 class="hero-h1" data-i18n-html="hero_h1">
+      Cross-Border Trade,<br>
+      <em>Sourcing &amp; Ship Provisions</em>
     </h1>
-    <p class="hero-sub">
-      Connecting verified suppliers with qualified buyers through disciplined, risk-controlled trade execution.
+    <p class="hero-sub" data-i18n="hero_sub">
+      Headquartered in Ho Chi Minh City, Vietnam — connecting verified ASEAN suppliers with qualified industrial and commercial buyers, alongside reliable ship chandling and provisions supply across Vietnam's major ports.
     </p>
     <div class="hero-actions">
-      <a href="#contact" class="btn-primary">Connect With Us</a>
-      <a href="#contact" class="btn-outline">Submit Requirement</a>
+      <a href="#contact" class="btn-primary" data-i18n="hero_btn_req">Submit Requirement</a>
+      <button type="button" class="btn-outline" onclick="downloadBrochure()">
+        <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
+        <span data-i18n="btn_brochure">Company Profile (PDF)</span>
+      </button>
     </div>
     <div class="hero-stats">
       <div>
-        <div class="hero-stat-val">ASEAN</div>
-        <div class="hero-stat-label">Supply Networks</div>
+        <div class="hero-stat-val">ASEAN → India</div>
+        <div class="hero-stat-label" data-i18n="stat_1">Trade Corridors</div>
       </div>
       <div>
-        <div class="hero-stat-val">India</div>
-        <div class="hero-stat-label">Primary Demand Market</div>
+        <div class="hero-stat-val">Vung Tau &amp; HCMC</div>
+        <div class="hero-stat-label" data-i18n="stat_2">Ship Provisions Coverage</div>
       </div>
       <div>
-        <div class="hero-stat-val">3</div>
-        <div class="hero-stat-label">Core Trade Categories</div>
+        <div class="hero-stat-val">6</div>
+        <div class="hero-stat-label" data-i18n="stat_3">Core Product Sectors</div>
+      </div>
+      <div>
+        <div class="hero-stat-val">100%</div>
+        <div class="hero-stat-label" data-i18n="stat_4">Compliance-First Execution</div>
       </div>
     </div>
   </div>
@@ -865,42 +1033,42 @@ body::before {
 
 <!-- ABOUT -->
 <section id="about">
-  <div class="section-eyebrow">About</div>
-  <h2 class="section-title fade-in">International Sourcing,<br>Executed with Discipline</h2>
-  <p class="section-body fade-in">Procureon Global operates as a structured B2B trade intermediary, facilitating cross-border sourcing between verified ASEAN-based suppliers and qualified buyers across India. Our approach is built on compliance-first trade execution — structured to eliminate ambiguity and reduce transactional risk at every stage.</p>
+  <div class="section-eyebrow" data-i18n="about_eyebrow">About Us</div>
+  <h2 class="section-title fade-in" data-i18n-html="about_title">Structured Trade &amp; Ship<br>Provisions, Executed with Discipline</h2>
+  <p class="section-body fade-in" data-i18n="about_body">Procureon Global Trade Services Co., Ltd. operates from Ho Chi Minh City across two synergistic divisions: structured B2B cross-border sourcing between ASEAN and India, and dedicated ship chandling &amp; provisions supply for vessels calling at Vietnamese ports.</p>
 
-  <div class="about-grid" style="margin-top: 3rem;">
+  <div class="about-grid">
     <div class="about-pillars">
       <div class="about-pillar fade-in">
         <div class="pillar-num">01</div>
         <div>
-          <div class="pillar-title">Cross-Border Sourcing</div>
-          <div class="pillar-text">We identify, vet, and engage suppliers across ASEAN markets — ensuring product quality, commercial viability, and regulatory compliance before any buyer engagement begins.</div>
+          <div class="pillar-title" data-i18n="pillar_1_t">ASEAN–India Cross-Border Sourcing</div>
+          <div class="pillar-text" data-i18n="pillar_1_p">We identify, vet, and engage suppliers across Southeast Asia — covering industrial materials, photocopier paper, and ceramic/porcelain tiles for qualified buyers.</div>
         </div>
       </div>
       <div class="about-pillar fade-in">
         <div class="pillar-num">02</div>
         <div>
-          <div class="pillar-title">ASEAN Supply → India Demand</div>
-          <div class="pillar-text">Our sourcing network spans Southeast Asia, with primary trade corridors mapped to industrial and manufacturing demand centres across India, enabling efficient, scalable supply flows.</div>
+          <div class="pillar-title" data-i18n="pillar_2_t">Vietnam Ship Chandling &amp; Provisions</div>
+          <div class="pillar-text" data-i18n="pillar_2_p">From our Ho Chi Minh City base, we procure and supply fresh, frozen, and dry provisions along with bonded stores to vessels at Vung Tau Anchorage, Cai Mep-Thi Vai, and Saigon river ports.</div>
         </div>
       </div>
       <div class="about-pillar fade-in">
         <div class="pillar-num">03</div>
         <div>
-          <div class="pillar-title">Compliance-First Execution</div>
-          <div class="pillar-text">Every transaction is structured around regulatory alignment, documentation integrity, and commercial clarity — from initial mapping through to order completion.</div>
+          <div class="pillar-title" data-i18n="pillar_3_t">Compliance-First Execution</div>
+          <div class="pillar-text" data-i18n="pillar_3_p">Every commercial and maritime transaction is structured around regulatory alignment, documentation integrity, and clear operational accountability.</div>
         </div>
       </div>
     </div>
-    <div class="fade-in" style="border: 1px solid var(--border); padding: 3rem; background: rgba(10,10,10,0.4);">
-      <div style="font-family: 'Montserrat', sans-serif; font-size: 0.65rem; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 1.5rem;">Our Mandate</div>
-      <div style="font-size: 1.35rem; font-weight: 300; line-height: 1.7; color: var(--white); font-style: italic; margin-bottom: 2rem;">
-        "Structured trade facilitation — bridging the gap between verified supply and qualified demand, across borders."
+    <div class="fade-in" style="border: 1px solid var(--border); padding: 3rem; background: rgba(10,14,24,0.55);">
+      <div style="font-family: 'Montserrat', sans-serif; font-size: 0.65rem; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 1.5rem;" data-i18n="mandate_label">Our Mandate</div>
+      <div style="font-size: 1.3rem; font-weight: 300; line-height: 1.7; color: var(--white); font-style: italic; margin-bottom: 2rem;" data-i18n="mandate_quote">
+        "Bridging verified supply with qualified demand — across industrial borders and Vietnamese ports."
       </div>
       <div style="height: 1px; background: var(--border); margin-bottom: 2rem;"></div>
-      <div style="font-size: 0.82rem; color: var(--muted); line-height: 1.8; font-weight: 300;">
-        We do not hold inventory. We do not operate speculatively. Every engagement is transaction-aligned — initiated by a defined requirement, executed through a verified supply chain.
+      <div style="font-size: 0.84rem; color: var(--muted); line-height: 1.8; font-weight: 300;" data-i18n="mandate_desc">
+        We operate on a disciplined, order-aligned model. Whether facilitating a multi-container shipment of paper, tiles, or industrial goods — or supplying fresh provisions to a vessel at Vung Tau — every engagement is executed with transparency and zero speculative risk.
       </div>
     </div>
   </div>
@@ -908,103 +1076,194 @@ body::before {
 
 <!-- SERVICES -->
 <section id="services">
-  <div class="section-eyebrow fade-in">What We Do</div>
-  <h2 class="section-title fade-in">Three Pillars of<br>Structured Trade</h2>
+  <div class="section-eyebrow fade-in" data-i18n="srv_eyebrow">Our Services</div>
+  <h2 class="section-title fade-in" data-i18n-html="srv_title">Industrial Trade &amp;<br>Ship Chandling Solutions</h2>
+  <p class="section-body fade-in" data-i18n="srv_body">Four integrated service pillars designed to support international manufacturers, commercial importers, and vessel operators.</p>
+
   <div class="services-grid">
     <div class="service-card fade-in">
-      <div class="service-icon">
-        <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-      </div>
-      <div class="service-title">Supplier Identification &amp; Verification</div>
-      <div class="service-text">We conduct structured due diligence across ASEAN supply markets — assessing manufacturing capacity, compliance credentials, and commercial reliability before any supplier is introduced to a buyer relationship.</div>
+      <div class="service-tag" data-i18n="tag_trade">Cross-Border Trade</div>
+      <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
+      <div class="service-title" data-i18n="srv_1_t">Supplier Identification &amp; Verification</div>
+      <div class="service-text" data-i18n="srv_1_p">Structured due diligence across ASEAN supply markets — assessing manufacturing capacity, quality certifications, and commercial reliability before buyer engagement.</div>
     </div>
+
     <div class="service-card fade-in">
-      <div class="service-icon">
-        <svg viewBox="0 0 24 24"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
-      </div>
-      <div class="service-title">Buyer Mapping &amp; Qualification</div>
-      <div class="service-text">We engage only with buyers whose requirements are defined, commercially viable, and operationally ready. This qualification layer ensures that every sourcing exercise is purposeful and transaction-aligned.</div>
+      <div class="service-tag" data-i18n="tag_trade">Cross-Border Trade</div>
+      <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg></div>
+      <div class="service-title" data-i18n="srv_2_t">Buyer Mapping &amp; Qualification</div>
+      <div class="service-text" data-i18n="srv_2_p">We engage with buyers whose specifications, volumes, and commercial terms are clearly defined — ensuring every sourcing exercise is purposeful and transaction-aligned.</div>
     </div>
+
     <div class="service-card fade-in">
-      <div class="service-icon">
-        <svg viewBox="0 0 24 24"><path d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2h-2a2 2 0 00-2 2"/></svg>
-      </div>
-      <div class="service-title">Trade Facilitation &amp; Execution</div>
-      <div class="service-text">From commercial structuring to order execution and documentation, we manage the full trade lifecycle — ensuring clarity, compliance, and accountability at every stage of the international transaction.</div>
+      <div class="service-tag" data-i18n="tag_trade">Cross-Border Trade</div>
+      <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7"/></svg></div>
+      <div class="service-title" data-i18n="srv_3_t">Trade Facilitation &amp; Execution</div>
+      <div class="service-text" data-i18n="srv_3_p">End-to-end management of commercial structuring, export-import documentation, and order execution — ensuring regulatory compliance across borders.</div>
     </div>
+
+    <div class="service-card fade-in">
+      <div class="service-tag" data-i18n="tag_maritime">Maritime Services</div>
+      <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M3 21h18M12 3v4M5 10l2-2"/></svg></div>
+      <div class="service-title" data-i18n="srv_4_t">Ship Chandling &amp; Provisions Supply</div>
+      <div class="service-text" data-i18n="srv_4_p">Sourcing and supply of fresh, chilled, frozen, and dry provisions along with bonded stores for international vessels calling at Vietnamese ports and anchorages.</div>
+    </div>
+  </div>
+
+  <div class="maritime-banner fade-in">
+    <div class="maritime-banner-text">
+      <h4 data-i18n="banner_h4">Vietnam Port &amp; Anchorage Coverage</h4>
+      <p data-i18n-html="banner_p">Operating from Ho Chi Minh City, we supply ship provisions across <strong>Vung Tau Anchorage</strong>, <strong>Cai Mep – Thi Vai Deep-Water Terminals</strong>, <strong>Cat Lai</strong>, and <strong>Hiep Phuoc</strong> river ports.</p>
+    </div>
+    <a href="#contact" class="btn-outline" data-i18n="banner_btn">Request Port Quote</a>
   </div>
 </section>
 
-<!-- CATEGORIES -->
-<section id="categories">
-  <div class="section-eyebrow fade-in">Product Categories</div>
-  <h2 class="section-title fade-in">Sectors We Facilitate</h2>
-  <p class="section-body fade-in">Our sourcing expertise is focused across three industrial categories, selected for cross-border trade viability and consistent buyer demand within the Indian manufacturing sector.</p>
-  <div class="categories-grid" style="margin-top: 3.5rem;">
-    <div class="category-card fade-in">
-      <div class="category-icon">
-        <svg viewBox="0 0 24 24"><path d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+<!-- PRODUCTS -->
+<section id="products">
+  <div class="section-eyebrow fade-in" data-i18n="prod_eyebrow">Product Portfolio</div>
+  <h2 class="section-title fade-in" data-i18n="prod_title">Products &amp; Sectors We Supply</h2>
+  <p class="section-body fade-in" data-i18n="prod_body">Filter our 6 core product categories across Industrial &amp; Commercial Trade and Ship Provisions.</p>
+
+  <div class="filter-bar fade-in">
+    <button class="filter-btn active" data-filter="all" data-i18n="filter_all">All Products (6)</button>
+    <button class="filter-btn" data-filter="industrial" data-i18n="filter_ind">Industrial &amp; Commercial (5)</button>
+    <button class="filter-btn" data-filter="maritime" data-i18n="filter_mar">Ship Provisions (1)</button>
+  </div>
+
+  <div class="categories-grid">
+    <!-- 1. Packaging Materials -->
+    <div class="category-card fade-in" data-category="industrial">
+      <div class="category-header">
+        <div class="category-icon"><svg viewBox="0 0 24 24"><path d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg></div>
+        <span class="category-badge" data-i18n="badge_ind">Industrial</span>
       </div>
-      <div class="category-name">Packaging Materials</div>
-      <div class="category-desc">Industrial-grade packaging solutions for manufacturing, logistics, and distribution applications — sourced to specification across ASEAN supply chains.</div>
+      <div class="category-name" data-i18n="cat_1_n">Packaging Materials</div>
+      <div class="category-desc" data-i18n="cat_1_d">Industrial-grade packaging solutions for manufacturing, logistics, and distribution — sourced to specification across ASEAN.</div>
+      <ul class="category-items">
+        <li data-i18n="cat_1_i1">Corrugated cartons &amp; heavy-duty boxes</li>
+        <li data-i18n="cat_1_i2">Stretch films, strapping &amp; protective wraps</li>
+        <li data-i18n="cat_1_i3">FIBC jumbo bags &amp; woven sacks</li>
+      </ul>
     </div>
-    <div class="category-card fade-in">
-      <div class="category-icon">
-        <svg viewBox="0 0 24 24"><path d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+
+    <!-- 2. Industrial Hardware -->
+    <div class="category-card fade-in" data-category="industrial">
+      <div class="category-header">
+        <div class="category-icon"><svg viewBox="0 0 24 24"><path d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg></div>
+        <span class="category-badge" data-i18n="badge_ind">Industrial</span>
       </div>
-      <div class="category-name">Industrial Hardware</div>
-      <div class="category-desc">Fasteners, fittings, structural components, and precision hardware for engineering and manufacturing environments — verified for quality and compliance standards.</div>
+      <div class="category-name" data-i18n="cat_2_n">Industrial Hardware</div>
+      <div class="category-desc" data-i18n="cat_2_d">Precision hardware and structural components for engineering and manufacturing environments, verified for quality standards.</div>
+      <ul class="category-items">
+        <li data-i18n="cat_2_i1">High-tensile fasteners, bolts &amp; anchors</li>
+        <li data-i18n="cat_2_i2">Valves, pipe fittings &amp; flanges</li>
+        <li data-i18n="cat_2_i3">Bearings, couplings &amp; structural fittings</li>
+      </ul>
     </div>
-    <div class="category-card fade-in">
-      <div class="category-icon">
-        <svg viewBox="0 0 24 24"><path d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+
+    <!-- 3. Industrial Consumables -->
+    <div class="category-card fade-in" data-category="industrial">
+      <div class="category-header">
+        <div class="category-icon"><svg viewBox="0 0 24 24"><path d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg></div>
+        <span class="category-badge" data-i18n="badge_ind">Industrial</span>
       </div>
-      <div class="category-name">Industrial Consumables</div>
-      <div class="category-desc">Maintenance materials, operational supplies, and process-critical consumables for industrial facilities — sourced at scale with documentation integrity.</div>
+      <div class="category-name" data-i18n="cat_3_n">Industrial Consumables</div>
+      <div class="category-desc" data-i18n="cat_3_d">Maintenance materials and process-critical consumables for industrial facilities — sourced at scale with full documentation.</div>
+      <ul class="category-items">
+        <li data-i18n="cat_3_i1">Abrasives, cutting discs &amp; welding supplies</li>
+        <li data-i18n="cat_3_i2">Industrial adhesives, sealants &amp; lubricants</li>
+        <li data-i18n="cat_3_i3">PPE, workwear &amp; facility maintenance goods</li>
+      </ul>
+    </div>
+
+    <!-- 4. Photocopier Paper -->
+    <div class="category-card fade-in" data-category="industrial">
+      <div class="category-header">
+        <div class="category-icon"><svg viewBox="0 0 24 24"><path d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z"/><path d="M13 3v6h6M9 13h6M9 17h4"/></svg></div>
+        <span class="category-badge" data-i18n="badge_comm">Commercial</span>
+      </div>
+      <div class="category-name" data-i18n="cat_7_n">Photocopier &amp; Office Paper</div>
+      <div class="category-desc" data-i18n="cat_7_d">High-brightness virgin wood-pulp copy paper sourced directly from verified ASEAN paper mills for wholesale and container-load distribution.</div>
+      <ul class="category-items">
+        <li data-i18n="cat_7_i1">A4 &amp; A3 sizes — 70 GSM, 75 GSM &amp; 80 GSM</li>
+        <li data-i18n="cat_7_i2">High-whiteness, jam-free laser &amp; inkjet grade</li>
+        <li data-i18n="cat_7_i3">500-sheet reams, export cartons &amp; FCL loads</li>
+      </ul>
+    </div>
+
+    <!-- 5. Ceramic & Porcelain Tiles -->
+    <div class="category-card fade-in" data-category="industrial">
+      <div class="category-header">
+        <div class="category-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="7.5"/><rect x="13.5" y="3" width="7.5" height="7.5"/><rect x="3" y="13.5" width="7.5" height="7.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5"/></svg></div>
+        <span class="category-badge" data-i18n="badge_build">Building Materials</span>
+      </div>
+      <div class="category-name" data-i18n="cat_8_n">Ceramic &amp; Porcelain Tiles</div>
+      <div class="category-desc" data-i18n="cat_8_d">Export-grade architectural and commercial tiles sourced to project specification with strict quality inspection and breakage-safe export packing.</div>
+      <ul class="category-items">
+        <li data-i18n="cat_8_i1">Glazed &amp; Polished Vitrified Tiles (GVT / PGVT)</li>
+        <li data-i18n="cat_8_i2">Large-format porcelain floor &amp; wall tiles</li>
+        <li data-i18n="cat_8_i3">Matte, glossy, marble &amp; wood-finish series</li>
+      </ul>
+    </div>
+
+    <!-- 6. Ship Provisions -->
+    <div class="category-card fade-in" data-category="maritime">
+      <div class="category-header">
+        <div class="category-icon"><svg viewBox="0 0 24 24"><path d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/></svg></div>
+        <span class="category-badge" data-i18n="badge_mar">Maritime</span>
+      </div>
+      <div class="category-name" data-i18n="cat_4_n">Ship Provisions &amp; Bonded Stores</div>
+      <div class="category-desc" data-i18n="cat_4_d">Quality-checked crew provisions packed for sea transit and delivered directly to berth or offshore anchorage.</div>
+      <ul class="category-items">
+        <li data-i18n="cat_4_i1">Fresh produce, meats, seafood &amp; dairy</li>
+        <li data-i18n="cat_4_i2">Dry groceries, rice, spices &amp; beverages</li>
+        <li data-i18n="cat_4_i3">Galley supplies &amp; crew welfare stores</li>
+      </ul>
     </div>
   </div>
 </section>
 
 <!-- PROCESS -->
 <section id="process">
-  <div class="section-eyebrow fade-in">Our Process</div>
-  <h2 class="section-title fade-in">From Requirement<br>to Execution</h2>
-  <p class="section-body fade-in">A structured, five-stage process governs every trade engagement — ensuring transparency, compliance, and accountability from first contact to transaction completion.</p>
+  <div class="section-eyebrow fade-in" data-i18n="proc_eyebrow">Our Process</div>
+  <h2 class="section-title fade-in" data-i18n-html="proc_title">From Requirement<br>to Execution</h2>
+  <p class="section-body fade-in" data-i18n="proc_body">A structured, five-stage workflow governs every cross-border trade order and ship provisions supply — ensuring transparency, compliance, and timely delivery.</p>
 
-  <div class="process-steps" style="margin-top: 5rem;">
+  <div class="process-steps">
     <div class="process-step fade-in">
       <div class="step-dot">01</div>
       <div>
-        <div class="step-title">Requirement Mapping</div>
-        <div class="step-text">Buyer requirements are documented in full — specifications, volumes, timelines, and compliance criteria — establishing a clear brief for sourcing.</div>
+        <div class="step-title" data-i18n="step_1_t">Requirement Mapping</div>
+        <div class="step-text" data-i18n="step_1_p">Specifications, GSM/tile specs, provision lists, volumes, port ETA, or delivery timelines are documented in full.</div>
       </div>
     </div>
     <div class="process-step fade-in">
       <div class="step-dot">02</div>
       <div>
-        <div class="step-title">Supplier Verification</div>
-        <div class="step-text">Suppliers are assessed against defined criteria including capacity, certifications, track record, and regulatory standing.</div>
+        <div class="step-title" data-i18n="step_2_t">Supplier Verification</div>
+        <div class="step-text" data-i18n="step_2_p">Suppliers are vetted for product quality, stock availability, compliance credentials, and commercial reliability.</div>
       </div>
     </div>
     <div class="process-step fade-in">
       <div class="step-dot">03</div>
       <div>
-        <div class="step-title">Commercial Structuring</div>
-        <div class="step-text">Trade terms, pricing frameworks, and documentation protocols are formalised — ensuring both parties operate within a defined commercial structure.</div>
+        <div class="step-title" data-i18n="step_3_t">Commercial Structuring</div>
+        <div class="step-text" data-i18n="step_3_p">Transparent pricing, trade terms, and documentation protocols are formalised before procurement begins.</div>
       </div>
     </div>
     <div class="process-step fade-in">
       <div class="step-dot">04</div>
       <div>
-        <div class="step-title">Order Execution</div>
-        <div class="step-text">The trade order is executed with active coordination — covering logistics, compliance documentation, and supplier-buyer communication.</div>
+        <div class="step-title" data-i18n="step_4_t">Order Execution</div>
+        <div class="step-text" data-i18n="step_4_p">Active coordination of procurement, customs/port documentation, and inland or vessel delivery.</div>
       </div>
     </div>
     <div class="process-step fade-in">
       <div class="step-dot">05</div>
       <div>
-        <div class="step-title">Transaction Completion</div>
-        <div class="step-text">Full documentation is finalised, delivery is confirmed, and the transaction is formally closed — with records maintained for audit and compliance.</div>
+        <div class="step-title" data-i18n="step_5_t">Transaction Completion</div>
+        <div class="step-text" data-i18n="step_5_p">Signed delivery receipts, compliance records, and final commercial documentation are closed out cleanly.</div>
       </div>
     </div>
   </div>
@@ -1012,73 +1271,73 @@ body::before {
 
 <!-- TESTIMONIALS -->
 <section id="testimonials">
-  <div class="section-eyebrow fade-in">Client Perspectives</div>
-  <h2 class="section-title fade-in">What Our Clients Say</h2>
+  <div class="section-eyebrow fade-in" data-i18n="test_eyebrow">Client Perspectives</div>
+  <h2 class="section-title fade-in" data-i18n="test_title">What Our Clients Say</h2>
   <div class="testimonials-grid">
     <div class="testimonial-card fade-in">
       <span class="quote-mark">"</span>
-      <p class="testimonial-text">Clear communication, structured approach, and reliable coordination throughout the sourcing process. The team understood our requirements from the outset.</p>
+      <p class="testimonial-text" data-i18n="test_1_p">Clear communication, structured approach, and reliable coordination throughout the sourcing process. The team understood our requirements from the outset.</p>
       <div class="testimonial-divider"></div>
-      <div class="testimonial-author">Procurement Manager<br>Industrial Packaging Firm</div>
+      <div class="testimonial-author" data-i18n-html="test_1_a">Procurement Manager<br>Industrial Packaging Firm</div>
     </div>
     <div class="testimonial-card fade-in">
       <span class="quote-mark">"</span>
-      <p class="testimonial-text">Procureon helped us identify the right supplier quickly without unnecessary back-and-forth. The verification process gave us confidence before we committed.</p>
+      <p class="testimonial-text" data-i18n="test_2_p">Procureon helped us identify the right supplier quickly without unnecessary back-and-forth. The verification process gave us confidence before we committed.</p>
       <div class="testimonial-divider"></div>
-      <div class="testimonial-author">Director<br>Manufacturing Company</div>
+      <div class="testimonial-author" data-i18n-html="test_2_a">Director<br>Manufacturing Company</div>
     </div>
     <div class="testimonial-card fade-in">
       <span class="quote-mark">"</span>
-      <p class="testimonial-text">The process was well-structured and transparent. Execution timelines were clearly maintained, and documentation was handled professionally throughout.</p>
+      <p class="testimonial-text" data-i18n="test_3_p">The process was well-structured and transparent. Execution timelines were clearly maintained, and documentation was handled professionally throughout.</p>
       <div class="testimonial-divider"></div>
-      <div class="testimonial-author">Operations Head<br>Engineering Firm</div>
+      <div class="testimonial-author" data-i18n-html="test_3_a">Operations Head<br>Engineering Firm</div>
     </div>
   </div>
 </section>
 
 <!-- BUSINESS MODEL -->
 <section id="model">
-  <div class="section-eyebrow fade-in">Business Model</div>
-  <h2 class="section-title fade-in">Trade Without Speculation</h2>
+  <div class="section-eyebrow fade-in" data-i18n="mod_eyebrow">Business Model</div>
+  <h2 class="section-title fade-in" data-i18n="mod_title">Trade Without Speculation</h2>
   <div class="model-grid">
     <div>
-      <p class="section-body fade-in">Procureon Global operates on a transaction-aligned model. Every engagement is driven by a defined buyer requirement — we do not hold inventory, we do not speculate on market movements, and we do not engage in unsolicited supply-push activity.</p>
+      <p class="section-body fade-in" data-i18n="mod_body">Procureon Global operates on a disciplined, transaction-aligned model. Every engagement is driven by a defined buyer or vessel requirement — we do not speculate on market movements, and we execute through verified suppliers and licensed local logistics partners.</p>
       <div class="model-points">
         <div class="model-point fade-in">
           <div class="model-point-text">
-            <strong>Structured Trade Only</strong>
-            Each engagement begins with a documented buyer requirement. No speculative sourcing, no unsolicited proposals.
+            <strong data-i18n="mod_1_t">Structured Trade &amp; Supply Only</strong>
+            <span data-i18n="mod_1_p">Each engagement begins with a documented requirement. No speculative sourcing, no unsolicited proposals.</span>
           </div>
         </div>
         <div class="model-point fade-in">
           <div class="model-point-text">
-            <strong>No Inventory Exposure</strong>
-            We facilitate trade between verified parties. We carry no stock and assume no inventory risk.
+            <strong data-i18n="mod_2_t">Zero Inventory Risk</strong>
+            <span data-i18n="mod_2_p">We procure directly against confirmed orders, ensuring fresh ship provisions and exact-spec commercial goods.</span>
           </div>
         </div>
         <div class="model-point fade-in">
           <div class="model-point-text">
-            <strong>Order-Based Execution</strong>
-            Every sourcing exercise is initiated by a confirmed requirement and executed through a structured order process.
+            <strong data-i18n="mod_3_t">Licensed Local Execution</strong>
+            <span data-i18n="mod_3_p">Physical deliveries and port logistics are executed in full compliance with Vietnamese regulations via licensed local operators.</span>
           </div>
         </div>
         <div class="model-point fade-in">
           <div class="model-point-text">
-            <strong>Compliance-First Approach</strong>
-            Regulatory alignment and documentation integrity are non-negotiable at every stage of the trade lifecycle.
+            <strong data-i18n="mod_4_t">Compliance-First Approach</strong>
+            <span data-i18n="mod_4_p">Regulatory alignment and documentation integrity are non-negotiable at every stage of the lifecycle.</span>
           </div>
         </div>
       </div>
     </div>
     <div class="model-visual fade-in">
       <div class="model-badge">
-        <div class="model-badge-title">Trade Principles</div>
+        <div class="model-badge-title" data-i18n="mod_badge_t">Operating Principles</div>
         <div style="height: 1px; background: var(--border); margin-bottom: 1.5rem;"></div>
-        <div class="model-badge-line"><span>Structured</span> — Every trade is defined before execution</div>
-        <div class="model-badge-line"><span>Verified</span> — Suppliers and buyers are qualified, not assumed</div>
-        <div class="model-badge-line"><span>Documented</span> — Full compliance trail maintained throughout</div>
-        <div class="model-badge-line"><span>Transparent</span> — No hidden layers in the trade chain</div>
-        <div class="model-badge-line"><span>Accountable</span> — Execution against defined timelines and terms</div>
+        <div class="model-badge-line" data-i18n-html="mod_b1"><span>Structured</span> — Every order is defined before execution</div>
+        <div class="model-badge-line" data-i18n-html="mod_b2"><span>Verified</span> — Suppliers and partners are qualified, not assumed</div>
+        <div class="model-badge-line" data-i18n-html="mod_b3"><span>Documented</span> — Full compliance trail maintained throughout</div>
+        <div class="model-badge-line" data-i18n-html="mod_b4"><span>Transparent</span> — Clear commercial terms with no hidden layers</div>
+        <div class="model-badge-line" data-i18n-html="mod_b5"><span>Accountable</span> — Execution against strict port and delivery timelines</div>
       </div>
     </div>
   </div>
@@ -1086,66 +1345,87 @@ body::before {
 
 <!-- CONTACT -->
 <section id="contact">
-  <div class="section-eyebrow fade-in">Contact</div>
-  <h2 class="section-title fade-in">Submit a Requirement<br>or Connect With Us</h2>
+  <div class="section-eyebrow fade-in" data-i18n="cnt_eyebrow">Contact</div>
+  <h2 class="section-title fade-in" data-i18n-html="cnt_title">Submit a Requirement<br>or Request a Quote</h2>
   <div class="contact-grid">
     <div class="contact-info fade-in">
-      <p style="font-size: 0.9rem; color: var(--muted); line-height: 1.8; font-weight: 300; max-width: 400px;">
-        If you have a specific sourcing requirement or wish to explore how Procureon Global can support your trade objectives, we welcome structured enquiries.
+      <p style="font-size: 0.9rem; color: var(--muted); line-height: 1.8; font-weight: 300; max-width: 440px;" data-i18n="cnt_body">
+        Whether you have a commercial sourcing requirement (paper, tiles, industrial supplies) or a ship provisions order at Vung Tau, Cai Mep, or Ho Chi Minh City, our team is ready to assist.
       </p>
       <div class="contact-detail">
-        <div class="contact-label">Email</div>
+        <div class="contact-label" data-i18n="cnt_hq_label">Headquarters</div>
+        <div class="contact-value" data-i18n-html="cnt_hq_val">Procureon Global Trade Services Co., Ltd.<br>110/20/14 Đường số 30, Phường An Nhơn,<br>Ho Chi Minh City, Vietnam</div>
+      </div>
+      <div class="contact-detail">
+        <div class="contact-label" data-i18n="cnt_email_label">Email</div>
         <div class="contact-value"><a href="mailto:info@procureonglobal.com">info@procureonglobal.com</a></div>
       </div>
       <div class="contact-detail">
-        <div class="contact-label">WhatsApp</div>
-        <div class="contact-value" style="margin-top: 0.5rem;">
+        <div class="contact-label" data-i18n="cnt_desk_label">Direct Desk &amp; Brochure</div>
+        <div class="contact-actions-row">
           <a class="btn-whatsapp" href="https://wa.me/919834966718" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-            Connect on WhatsApp
+            <span data-i18n="btn_wa">Connect on WhatsApp</span>
           </a>
+          <button type="button" class="btn-outline" style="padding: 0.9rem 1.4rem;" onclick="downloadBrochure()">
+            <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2"/></svg>
+            <span data-i18n="btn_brochure">Company Profile (PDF)</span>
+          </button>
         </div>
-      </div>
-      <div class="contact-detail">
-        <div class="contact-label">Scope</div>
-        <div class="contact-value" style="font-size: 0.85rem; color: var(--muted); line-height: 1.7; font-weight: 300;">Cross-border B2B trade enquiries only.<br>Industrial and manufacturing sectors.<br>ASEAN supply — India demand corridors.</div>
       </div>
     </div>
 
-   <form class="contact-form fade-in" 
-      action="https://formsubmit.co/info@procureonglobal.com" 
+    <form class="contact-form fade-in"
+      action="https://formsubmit.co/info@procureonglobal.com"
       method="POST">
-  <!-- Hidden settings -->
-  <input type="hidden" name="_captcha" value="false">
-  <input type="hidden" name="_subject" value="New Enquiry - Procureon Global">
-  <input type="hidden" name="_template" value="table">
-  <input type="hidden" name="_next" value="https://procureonglobal.com/thankyou.html">
-  <input type="hidden" name="_autoresponse" value="Thank you for contacting Procureon Global. Our team will reach out within 24 hours.">
-  <input type="hidden" name="_replyto" value="email">
-  <div class="form-row">
-    <div class="form-group">
-      <label class="form-label">Full Name</label>
-      <input class="form-input" name="name" type="text" placeholder="Your name" required />
-    </div>
-    <div class="form-group">
-      <label class="form-label">Company</label>
-      <input class="form-input" name="company" type="text" placeholder="Company name" required />
-    </div>
-  </div>
-  <div class="form-group">
-    <label class="form-label">Email Address</label>
-    <input class="form-input" name="email" type="email" placeholder="your@company.com" required />
-  </div>
-  <div class="form-group">
-    <label class="form-label">Trade Requirement</label>
-    <textarea class="form-textarea" name="requirement"
-      placeholder="Briefly describe your sourcing requirement — product category, approximate volume, and timeline."
-      required></textarea>
-  </div>
-  <button type="submit" class="btn-primary" style="align-self: flex-start; border: none;">
-    Submit Requirement
-  </button>
-</form>
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_subject" value="New Enquiry - Procureon Global">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://procureonglobal.com/thankyou.html">
+      <input type="hidden" name="_autoresponse" value="Thank you for contacting Procureon Global. Our team will reach out within 24 hours.">
+      <input type="hidden" name="_replyto" value="email">
+
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" data-i18n="f_name">Full Name</label>
+          <input class="form-input" name="name" type="text" placeholder="Your name" data-i18n-placeholder="ph_name" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-i18n="f_company">Company / Vessel Name</label>
+          <input class="form-input" name="company" type="text" placeholder="Company or Vessel name" data-i18n-placeholder="ph_company" required />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" data-i18n="f_email">Email Address</label>
+          <input class="form-input" name="email" type="email" placeholder="your@company.com" data-i18n-placeholder="ph_email" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-i18n="f_div">Service / Product Division</label>
+          <select class="form-select" name="division" required>
+            <option value="" disabled selected data-i18n="opt_default">Select a division</option>
+            <option value="Photocopier Paper & Office Supplies" data-i18n="opt_paper">Photocopier Paper &amp; Office Supplies</option>
+            <option value="Ceramic & Porcelain Tiles" data-i18n="opt_tiles">Ceramic &amp; Porcelain Tiles</option>
+            <option value="Industrial Packaging, Hardware & Consumables" data-i18n="opt_ind">Industrial Packaging, Hardware &amp; Consumables</option>
+            <option value="Ship Chandling & Provisions" data-i18n="opt_chandling">Ship Chandling &amp; Provisions</option>
+            <option value="Partnership / General Enquiry" data-i18n="opt_partner">Partnership / General Enquiry</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" data-i18n="f_req">Requirement Details</label>
+        <textarea class="form-textarea" name="requirement"
+          placeholder="Describe your sourcing requirement (e.g., A4 80 GSM paper volume, tile size/finish, or ship provisions list & port ETA)."
+          data-i18n-placeholder="ph_req"
+          required></textarea>
+      </div>
+
+      <button type="submit" class="btn-primary" style="align-self: flex-start; border: none;" data-i18n="f_submit">
+        Submit Requirement
+      </button>
+    </form>
   </div>
 </section>
 
@@ -1153,56 +1433,353 @@ body::before {
 <footer>
   <div>
     <div class="footer-brand">Procureon <span>Global</span></div>
-    <div class="footer-tagline" style="margin-top: 0.5rem;">Structured B2B Trade. No Speculation. No Inventory Risk.</div>
+    <div class="footer-tagline" style="margin-top: 0.5rem;" data-i18n="footer_tag">Structured B2B Trade &amp; Ship Provisions. Compliance-First Execution.</div>
   </div>
-  <div class="footer-copy">© 2025 Procureon Global. All rights reserved.</div>
+  <div class="footer-copy" data-i18n="footer_copy">© 2026 Procureon Global Trade Services Co., Ltd. All rights reserved.</div>
 </footer>
 
 <script>
-  // Intersection observer for fade-in
+  // ─── SCROLL REVEAL ───────────────────────────────────
   const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry, i) => {
+    entries.forEach((entry) => {
       if (entry.isIntersecting) {
-        setTimeout(() => {
-          entry.target.classList.add('visible');
-        }, 80);
+        setTimeout(() => entry.target.classList.add('visible'), 80);
         observer.unobserve(entry.target);
       }
     });
   }, { threshold: 0.12 });
-
   document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
 
-  // Hamburger toggle
+  // ─── MOBILE NAV ──────────────────────────────────────
   const ham = document.getElementById('hamburger');
-  const navLinks = document.querySelector('.nav-links');
-  ham && ham.addEventListener('click', () => {
-    navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
-    navLinks.style.flexDirection = 'column';
-    navLinks.style.position = 'absolute';
-    navLinks.style.top = '72px';
-    navLinks.style.left = '0';
-    navLinks.style.right = '0';
-    navLinks.style.background = 'rgba(10,10,10,0.97)';
-    navLinks.style.padding = '1.5rem 5vw';
-    navLinks.style.borderBottom = '1px solid rgba(227,169,59,0.1)';
+  const navLinks = document.getElementById('navLinks');
+  if (ham && navLinks) {
+    ham.addEventListener('click', () => navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('open'));
+    });
+  }
+
+  // ─── PRODUCT FILTER ──────────────────────────────────
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const categoryCards = document.querySelectorAll('.category-card');
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.getAttribute('data-filter');
+      categoryCards.forEach(card => {
+        if (filter === 'all' || card.getAttribute('data-category') === filter) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    });
   });
 
-  // Form submit
-  function handleSubmit(e) {
-    e.preventDefault();
-    const msg = document.getElementById('form-msg');
-    msg.style.display = 'block';
-    e.target.reset();
-    setTimeout(() => { msg.style.display = 'none'; }, 6000);
+  // ─── LANGUAGE DICTIONARY (EN / VI) ───────────────────
+  let currentLang = 'en';
+  const translations = {
+    en: {
+      nav_about: "About", nav_services: "Services", nav_products: "Products", nav_process: "Process", nav_contact: "Contact", nav_cta: "Connect With Us",
+      hero_eyebrow: "Procureon Global Trade Services",
+      hero_h1: "Cross-Border Trade,<br><em>Sourcing &amp; Ship Provisions</em>",
+      hero_sub: "Headquartered in Ho Chi Minh City, Vietnam — connecting verified ASEAN suppliers with qualified industrial and commercial buyers, alongside reliable ship chandling and provisions supply across Vietnam's major ports.",
+      hero_btn_req: "Submit Requirement",
+      btn_brochure: "Company Profile (PDF)",
+      stat_1: "Trade Corridors", stat_2: "Ship Provisions Coverage", stat_3: "Core Product Sectors", stat_4: "Compliance-First Execution",
+      about_eyebrow: "About Us",
+      about_title: "Structured Trade &amp; Ship<br>Provisions, Executed with Discipline",
+      about_body: "Procureon Global Trade Services Co., Ltd. operates from Ho Chi Minh City across two synergistic divisions: structured B2B cross-border sourcing between ASEAN and India, and dedicated ship chandling & provisions supply for vessels calling at Vietnamese ports.",
+      pillar_1_t: "ASEAN–India Cross-Border Sourcing",
+      pillar_1_p: "We identify, vet, and engage suppliers across Southeast Asia — covering industrial materials, photocopier paper, and ceramic/porcelain tiles for qualified buyers.",
+      pillar_2_t: "Vietnam Ship Chandling & Provisions",
+      pillar_2_p: "From our Ho Chi Minh City base, we procure and supply fresh, frozen, and dry provisions along with bonded stores to vessels at Vung Tau Anchorage, Cai Mep-Thi Vai, and Saigon river ports.",
+      pillar_3_t: "Compliance-First Execution",
+      pillar_3_p: "Every commercial and maritime transaction is structured around regulatory alignment, documentation integrity, and clear operational accountability.",
+      mandate_label: "Our Mandate",
+      mandate_quote: "\"Bridging verified supply with qualified demand — across industrial borders and Vietnamese ports.\"",
+      mandate_desc: "We operate on a disciplined, order-aligned model. Whether facilitating a multi-container shipment of paper, tiles, or industrial goods — or supplying fresh provisions to a vessel at Vung Tau — every engagement is executed with transparency and zero speculative risk.",
+      srv_eyebrow: "Our Services",
+      srv_title: "Industrial Trade &amp;<br>Ship Chandling Solutions",
+      srv_body: "Four integrated service pillars designed to support international manufacturers, commercial importers, and vessel operators.",
+      tag_trade: "Cross-Border Trade", tag_maritime: "Maritime Services",
+      srv_1_t: "Supplier Identification & Verification", srv_1_p: "Structured due diligence across ASEAN supply markets — assessing manufacturing capacity, quality certifications, and commercial reliability before buyer engagement.",
+      srv_2_t: "Buyer Mapping & Qualification", srv_2_p: "We engage with buyers whose specifications, volumes, and commercial terms are clearly defined — ensuring every sourcing exercise is purposeful and transaction-aligned.",
+      srv_3_t: "Trade Facilitation & Execution", srv_3_p: "End-to-end management of commercial structuring, export-import documentation, and order execution — ensuring regulatory compliance across borders.",
+      srv_4_t: "Ship Chandling & Provisions Supply", srv_4_p: "Sourcing and supply of fresh, chilled, frozen, and dry provisions along with bonded stores for international vessels calling at Vietnamese ports and anchorages.",
+      banner_h4: "Vietnam Port & Anchorage Coverage",
+      banner_p: "Operating from Ho Chi Minh City, we supply ship provisions across <strong>Vung Tau Anchorage</strong>, <strong>Cai Mep – Thi Vai Deep-Water Terminals</strong>, <strong>Cat Lai</strong>, and <strong>Hiep Phuoc</strong> river ports.",
+      banner_btn: "Request Port Quote",
+      prod_eyebrow: "Product Portfolio", prod_title: "Products & Sectors We Supply",
+      prod_body: "Filter our 6 core product categories across Industrial & Commercial Trade and Ship Provisions.",
+      filter_all: "All Products (6)", filter_ind: "Industrial & Commercial (5)", filter_mar: "Ship Provisions (1)",
+      badge_ind: "Industrial", badge_comm: "Commercial", badge_build: "Building Materials", badge_mar: "Maritime",
+      cat_1_n: "Packaging Materials", cat_1_d: "Industrial-grade packaging solutions for manufacturing, logistics, and distribution — sourced to specification across ASEAN.",
+      cat_1_i1: "Corrugated cartons & heavy-duty boxes", cat_1_i2: "Stretch films, strapping & protective wraps", cat_1_i3: "FIBC jumbo bags & woven sacks",
+      cat_2_n: "Industrial Hardware", cat_2_d: "Precision hardware and structural components for engineering and manufacturing environments, verified for quality standards.",
+      cat_2_i1: "High-tensile fasteners, bolts & anchors", cat_2_i2: "Valves, pipe fittings & flanges", cat_2_i3: "Bearings, couplings & structural fittings",
+      cat_3_n: "Industrial Consumables", cat_3_d: "Maintenance materials and process-critical consumables for industrial facilities — sourced at scale with full documentation.",
+      cat_3_i1: "Abrasives, cutting discs & welding supplies", cat_3_i2: "Industrial adhesives, sealants & lubricants", cat_3_i3: "PPE, workwear & facility maintenance goods",
+      cat_7_n: "Photocopier & Office Paper", cat_7_d: "High-brightness virgin wood-pulp copy paper sourced directly from verified ASEAN paper mills for wholesale and container-load distribution.",
+      cat_7_i1: "A4 & A3 sizes — 70 GSM, 75 GSM & 80 GSM", cat_7_i2: "High-whiteness, jam-free laser & inkjet grade", cat_7_i3: "500-sheet reams, export cartons & FCL loads",
+      cat_8_n: "Ceramic & Porcelain Tiles", cat_8_d: "Export-grade architectural and commercial tiles sourced to project specification with strict quality inspection and breakage-safe export packing.",
+      cat_8_i1: "Glazed & Polished Vitrified Tiles (GVT / PGVT)", cat_8_i2: "Large-format porcelain floor & wall tiles", cat_8_i3: "Matte, glossy, marble & wood-finish series",
+      cat_4_n: "Ship Provisions & Bonded Stores", cat_4_d: "Quality-checked crew provisions packed for sea transit and delivered directly to berth or offshore anchorage.",
+      cat_4_i1: "Fresh produce, meats, seafood & dairy", cat_4_i2: "Dry groceries, rice, spices & beverages", cat_4_i3: "Galley supplies & crew welfare stores",
+      proc_eyebrow: "Our Process", proc_title: "From Requirement<br>to Execution",
+      proc_body: "A structured, five-stage workflow governs every cross-border trade order and ship provisions supply — ensuring transparency, compliance, and timely delivery.",
+      step_1_t: "Requirement Mapping", step_1_p: "Specifications, GSM/tile specs, provision lists, volumes, port ETA, or delivery timelines are documented in full.",
+      step_2_t: "Supplier Verification", step_2_p: "Suppliers are vetted for product quality, stock availability, compliance credentials, and commercial reliability.",
+      step_3_t: "Commercial Structuring", step_3_p: "Transparent pricing, trade terms, and documentation protocols are formalised before procurement begins.",
+      step_4_t: "Order Execution", step_4_p: "Active coordination of procurement, customs/port documentation, and inland or vessel delivery.",
+      step_5_t: "Transaction Completion", step_5_p: "Signed delivery receipts, compliance records, and final commercial documentation are closed out cleanly.",
+      test_eyebrow: "Client Perspectives", test_title: "What Our Clients Say",
+      test_1_p: "Clear communication, structured approach, and reliable coordination throughout the sourcing process. The team understood our requirements from the outset.",
+      test_1_a: "Procurement Manager<br>Industrial Packaging Firm",
+      test_2_p: "Procureon helped us identify the right supplier quickly without unnecessary back-and-forth. The verification process gave us confidence before we committed.",
+      test_2_a: "Director<br>Manufacturing Company",
+      test_3_p: "The process was well-structured and transparent. Execution timelines were clearly maintained, and documentation was handled professionally throughout.",
+      test_3_a: "Operations Head<br>Engineering Firm",
+      mod_eyebrow: "Business Model", mod_title: "Trade Without Speculation",
+      mod_body: "Procureon Global operates on a disciplined, transaction-aligned model. Every engagement is driven by a defined buyer or vessel requirement — we do not speculate on market movements, and we execute through verified suppliers and licensed local logistics partners.",
+      mod_1_t: "Structured Trade & Supply Only", mod_1_p: "Each engagement begins with a documented requirement. No speculative sourcing, no unsolicited proposals.",
+      mod_2_t: "Zero Inventory Risk", mod_2_p: "We procure directly against confirmed orders, ensuring fresh ship provisions and exact-spec commercial goods.",
+      mod_3_t: "Licensed Local Execution", mod_3_p: "Physical deliveries and port logistics are executed in full compliance with Vietnamese regulations via licensed local operators.",
+      mod_4_t: "Compliance-First Approach", mod_4_p: "Regulatory alignment and documentation integrity are non-negotiable at every stage of the lifecycle.",
+      mod_badge_t: "Operating Principles",
+      mod_b1: "<span>Structured</span> — Every order is defined before execution",
+      mod_b2: "<span>Verified</span> — Suppliers and partners are qualified, not assumed",
+      mod_b3: "<span>Documented</span> — Full compliance trail maintained throughout",
+      mod_b4: "<span>Transparent</span> — Clear commercial terms with no hidden layers",
+      mod_b5: "<span>Accountable</span> — Execution against strict port and delivery timelines",
+      cnt_eyebrow: "Contact", cnt_title: "Submit a Requirement<br>or Request a Quote",
+      cnt_body: "Whether you have a commercial sourcing requirement (paper, tiles, industrial supplies) or a ship provisions order at Vung Tau, Cai Mep, or Ho Chi Minh City, our team is ready to assist.",
+      cnt_hq_label: "Headquarters",
+      cnt_hq_val: "Procureon Global Trade Services Co., Ltd.<br>110/20/14 Đường số 30, Phường An Nhơn,<br>Ho Chi Minh City, Vietnam",
+      cnt_email_label: "Email", cnt_desk_label: "Direct Desk & Brochure", btn_wa: "Connect on WhatsApp",
+      f_name: "Full Name", f_company: "Company / Vessel Name", f_email: "Email Address", f_div: "Service / Product Division", f_req: "Requirement Details", f_submit: "Submit Requirement",
+      ph_name: "Your name", ph_company: "Company or Vessel name", ph_email: "your@company.com",
+      ph_req: "Describe your sourcing requirement (e.g., A4 80 GSM paper volume, tile size/finish, or ship provisions list & port ETA).",
+      opt_default: "Select a division", opt_paper: "Photocopier Paper & Office Supplies", opt_tiles: "Ceramic & Porcelain Tiles",
+      opt_ind: "Industrial Packaging, Hardware & Consumables", opt_chandling: "Ship Chandling & Provisions",
+      opt_partner: "Partnership / General Enquiry",
+      footer_tag: "Structured B2B Trade & Ship Provisions. Compliance-First Execution.",
+      footer_copy: "© 2026 Procureon Global Trade Services Co., Ltd. All rights reserved."
+    },
+    vi: {
+      nav_about: "Giới Thiệu", nav_services: "Dịch Vụ", nav_products: "Sản Phẩm", nav_process: "Quy Trình", nav_contact: "Liên Hệ", nav_cta: "Kết Nối Ngay",
+      hero_eyebrow: "CÔNG TY TNHH PROCUREON GLOBAL TRADE SERVICES",
+      hero_h1: "Thương Mại Xuyên Biên Giới,<br><em>Thu Mua &amp; Cung Ứng Tàu Biển</em>",
+      hero_sub: "Trụ sở tại TP. Hồ Chí Minh, Việt Nam — kết nối nhà cung cấp ASEAN đã xác minh với khách hàng doanh nghiệp, đồng thời cung ứng thực phẩm và nhu yếu phẩm tàu biển tại các cảng trọng điểm của Việt Nam.",
+      hero_btn_req: "Gửi Yêu Cầu Báo Giá",
+      btn_brochure: "Hồ Sơ Năng Lực (PDF)",
+      stat_1: "Hành Lang Thương Mại", stat_2: "Khu Vực Cung Ứng Tàu Biển", stat_3: "Nhóm Sản Phẩm Cốt Lõi", stat_4: "Tuân Thủ Pháp Lý Tuyệt Đối",
+      about_eyebrow: "Về Chúng Tôi",
+      about_title: "Thương Mại &amp; Cung Ứng Thực Phẩm<br>Tàu Biển Chuẩn Mực, Chuyên Nghiệp",
+      about_body: "Công ty TNHH Procureon Global Trade Services hoạt động tại TP. Hồ Chí Minh với hai mảng cốt lõi: xúc tiến thu mua B2B xuyên biên giới (ASEAN – Ấn Độ) và cung ứng thực phẩm, hàng miễn thuế cho tàu biển tại các cảng Việt Nam.",
+      pillar_1_t: "Thu Mua Xuyên Biên Giới ASEAN – Ấn Độ",
+      pillar_1_p: "Tìm kiếm, thẩm định và kết nối nhà cung cấp uy tín tại Đông Nam Á — bao gồm vật tư công nghiệp, giấy in/photo và gạch ốp lát cho đối tác thương mại.",
+      pillar_2_t: "Cung Ứng Thực Phẩm Tàu Biển Tại Việt Nam",
+      pillar_2_p: "Từ trụ sở TP. Hồ Chí Minh, chúng tôi thu mua và cung cấp thực phẩm tươi sống, đông lạnh, đồ khô và hàng miễn thuế đến tàu tại Khu neo Vũng Tàu, Cái Mép – Thị Vải và các cảng sông Sài Gòn.",
+      pillar_3_t: "Thực Thi Chuẩn Tuân Thủ",
+      pillar_3_p: "Mọi giao dịch thương mại và hàng hải đều đảm bảo tính minh bạch, đầy đủ chứng từ xuất nhập khẩu và tuân thủ nghiêm ngặt quy định pháp luật.",
+      mandate_label: "Sứ Mệnh",
+      mandate_quote: "\"Kết nối nguồn cung xác thực với nhu cầu thực tế — xuyên suốt biên giới thương mại và các cảng biển Việt Nam.\"",
+      mandate_desc: "Chúng tôi vận hành theo mô hình gắn liền đơn hàng thực tế. Dù là lô hàng container giấy photo, gạch ốp lát, vật tư công nghiệp hay đơn thực phẩm cho tàu tại Vũng Tàu, mọi quy trình đều rõ ràng và không rủi ro đầu cơ.",
+      srv_eyebrow: "Dịch Vụ",
+      srv_title: "Giải Pháp Thương Mại Công Nghiệp<br>&amp; Cung Ứng Tàu Biển",
+      srv_body: "Bốn trụ cột dịch vụ tích hợp hỗ trợ nhà sản xuất quốc tế, nhà nhập khẩu thương mại và đơn vị khai thác tàu biển.",
+      tag_trade: "Thương Mại Xuyên Biên Giới", tag_maritime: "Dịch Vụ Hàng Hải",
+      srv_1_t: "Tìm Kiếm & Thẩm Định Nhà Cung Cấp", srv_1_p: "Đánh giá năng lực sản xuất, chứng chỉ chất lượng và uy tín thương mại của nhà cung cấp ASEAN trước khi kết nối giao dịch.",
+      srv_2_t: "Kết Nối & Sàng Lọc Người Mua", srv_2_p: "Làm việc với các đối tác có quy cách, sản lượng và điều kiện thương mại rõ ràng — giúp quá trình thu mua hiệu quả và đúng mục tiêu.",
+      srv_3_t: "Xúc Tiến & Thực Thi Thương Mại", srv_3_p: "Quản lý trọn gói từ cấu trúc thương mại, chứng từ xuất nhập khẩu đến điều phối giao nhận xuyên biên giới.",
+      srv_4_t: "Cung Ứng Thực Phẩm & Hàng Miễn Thuế", srv_4_p: "Thu mua và cung cấp thực phẩm tươi sống, đông lạnh, đồ khô và nhu yếu phẩm cho tàu biển quốc tế tại các cảng và khu neo đậu Việt Nam.",
+      banner_h4: "Phạm Vi Cảng & Khu Neo Đậu Việt Nam",
+      banner_p: "Điều hành từ TP. Hồ Chí Minh, chúng tôi cung ứng thực phẩm tàu biển tại <strong>Khu neo Vũng Tàu</strong>, <strong>Cụm cảng nước sâu Cái Mép – Thị Vải</strong>, <strong>Cát Lái</strong> và <strong>Hiệp Phước</strong>.",
+      banner_btn: "Yêu Cầu Báo Giá Cảng",
+      prod_eyebrow: "Danh Mục Sản Phẩm", prod_title: "Sản Phẩm & Ngành Hàng Cung Ứng",
+      prod_body: "Lọc 6 nhóm sản phẩm chủ lực thuộc mảng Thương Mại Công Nghiệp & Cung Ứng Thực Phẩm Tàu Biển.",
+      filter_all: "Tất Cả Sản Phẩm (6)", filter_ind: "Công Nghiệp & Thương Mại (5)", filter_mar: "Thực Phẩm Tàu Biển (1)",
+      badge_ind: "Công Nghiệp", badge_comm: "Thương Mại", badge_build: "Vật Liệu Xây Dựng", badge_mar: "Hàng Hải",
+      cat_1_n: "Vật Liệu Đóng Gói", cat_1_d: "Giải pháp bao bì công nghiệp cho sản xuất, logistics và phân phối — thu mua theo đúng quy cách từ chuỗi cung ứng ASEAN.",
+      cat_1_i1: "Thùng carton sóng & hộp chịu lực", cat_1_i2: "Màng PE quấn pallet, dây đai & màng bảo vệ", cat_1_i3: "Bao jumbo FIBC & bao dệt PP",
+      cat_2_n: "Kim Khí & Thiết Bị Công Nghiệp", cat_2_d: "Phụ kiện cơ khí chính xác và linh kiện kết cấu cho nhà máy sản xuất, được kiểm định tiêu chuẩn kỹ thuật.",
+      cat_2_i1: "Bu lông, ốc vít cường độ cao & neo", cat_2_i2: "Van công nghiệp, phụ kiện ống & mặt bích", cat_2_i3: "Vòng bi, khớp nối & phụ kiện kết cấu",
+      cat_3_n: "Vật Tư Tiêu Hao Công Nghiệp", cat_3_d: "Vật tư bảo trì và tiêu hao thiết yếu cho dây chuyền nhà máy — cung ứng số lượng lớn kèm đầy đủ chứng từ.",
+      cat_3_i1: "Đá mài, đĩa cắt & vật tư ngành hàn", cat_3_i2: "Keo dán công nghiệp, chất bịt kín & dầu nhờn", cat_3_i3: "Bảo hộ lao động (PPE) & vật tư bảo trì",
+      cat_7_n: "Giấy In & Giấy Photocopy", cat_7_d: "Giấy in bột gỗ nguyên sinh độ trắng cao, nhập trực tiếp từ các nhà máy giấy uy tín tại ASEAN cho phân phối sỉ và nguyên container.",
+      cat_7_i1: "Khổ A4 & A3 — định lượng 70, 75 & 80 GSM", cat_7_i2: "Độ trắng cao, chống kẹt giấy cho máy in laser/phun", cat_7_i3: "Ram 500 tờ, thùng xuất khẩu & lô hàng FCL",
+      cat_8_n: "Gạch Men & Gạch Porcelain", cat_8_d: "Gạch ốp lát kiến trúc và thương mại đạt chuẩn xuất khẩu, kiểm tra chất lượng nghiêm ngặt và đóng kiện chống vỡ.",
+      cat_8_i1: "Gạch bán sứ & Porcelain phủ men/bóng (GVT/PGVT)", cat_8_i2: "Gạch lát nền & ốp tường khổ lớn", cat_8_i3: "Bề mặt mờ, bóng kiếng, vân đá & vân gỗ",
+      cat_4_n: "Thực Phẩm & Hàng Miễn Thuế Tàu Biển", cat_4_d: "Thực phẩm thuyền viên được kiểm định vệ sinh, đóng gói chuẩn đi biển và giao tận cầu cảng hoặc khu neo.",
+      cat_4_i1: "Rau củ quả tươi, thịt, hải sản & sữa", cat_4_i2: "Thực phẩm khô, gạo, gia vị & đồ uống", cat_4_i3: "Vật tư nhà bếp & nhu yếu phẩm thuyền viên",
+      proc_eyebrow: "Quy Trình", proc_title: "Từ Yêu Cầu<br>Đến Bàn Giao",
+      proc_body: "Quy trình 5 bước chuẩn hóa cho mọi đơn hàng thương mại xuyên biên giới và cung ứng thực phẩm tàu biển — đảm bảo minh bạch và đúng tiến độ.",
+      step_1_t: "Tiếp Nhận Yêu Cầu", step_1_p: "Ghi nhận đầy đủ quy cách, định lượng giấy/gạch, danh mục thực phẩm, số lượng và thời gian tàu đến (ETA).",
+      step_2_t: "Thẩm Định Nguồn Cung", step_2_p: "Kiểm tra chất lượng hàng hóa, tồn kho, chứng nhận hợp quy và năng lực nhà cung cấp.",
+      step_3_t: "Cấu Trúc Thương Mại", step_3_p: "Thống nhất báo giá minh bạch, điều kiện thanh toán và bộ chứng từ trước khi triển khai.",
+      step_4_t: "Thực Thi Đơn Hàng", step_4_p: "Điều phối thu mua, thủ tục hải quan/cảng vụ và giao hàng tận nơi hoặc lên tàu.",
+      step_5_t: "Hoàn Tất Giao Dịch", step_5_p: "Bàn giao biên bản ký nhận, hóa đơn chứng từ đầy đủ và lưu trữ hồ sơ tuân thủ.",
+      test_eyebrow: "Khách Hàng Đánh Giá", test_title: "Phản Hồi Từ Đối Tác",
+      test_1_p: "Trao đổi rõ ràng, quy trình bài bản và phối hợp đáng tin cậy trong suốt quá trình thu mua. Đội ngũ nắm bắt rất nhanh yêu cầu của chúng tôi.",
+      test_1_a: "Quản Lý Thu Mua<br>Doanh Nghiệp Bao Bì Công Nghiệp",
+      test_2_p: "Procureon giúp chúng tôi tìm đúng nhà cung cấp nhanh chóng. Quy trình thẩm định kỹ lưỡng giúp chúng tôi yên tâm trước khi ký kết.",
+      test_2_a: "Giám Đốc<br>Công Ty Sản Xuất",
+      test_3_p: "Quy trình minh bạch và có tổ chức. Tiến độ giao hàng được đảm bảo đúng cam kết cùng bộ chứng từ chuyên nghiệp.",
+      test_3_a: "Trưởng Phòng Vận Hành<br>Công Ty Kỹ Thuật",
+      mod_eyebrow: "Mô Hình Kinh Doanh", mod_title: "Thương Mại Không Đầu Cơ",
+      mod_body: "Procureon Global vận hành theo mô hình gắn liền giao dịch thực tế. Mọi đơn hàng đều xuất phát từ nhu cầu cụ thể của khách hàng hoặc tàu biển — thực thi qua chuỗi cung ứng đã xác minh và đối tác vận tải nội địa có giấy phép.",
+      mod_1_t: "Chỉ Giao Dịch Theo Đơn Hàng Rõ Ràng", mod_1_p: "Mỗi hợp đồng bắt đầu từ yêu cầu cụ thể. Không thu mua đầu cơ, không chào hàng thiếu kiểm chứng.",
+      mod_2_t: "Không Rủi Ro Tồn Kho", mod_2_p: "Thu mua trực tiếp theo đơn xác nhận, đảm bảo thực phẩm tàu biển luôn tươi mới và hàng thương mại đúng chuẩn.",
+      mod_3_t: "Thực Thi Nội Địa Hợp Pháp", mod_3_p: "Giao nhận và hậu cần cảng được thực hiện qua các đơn vị vận tải Việt Nam có đầy đủ giấy phép.",
+      mod_4_t: "Tuân Thủ Pháp Lý Hàng Đầu", mod_4_p: "Tính hợp lệ của chứng từ và quy định pháp luật luôn là ưu tiên tuyệt đối ở mọi giai đoạn.",
+      mod_badge_t: "Nguyên Tắc Vận Hành",
+      mod_b1: "<span>Bài Bản</span> — Mọi đơn hàng được định rõ trước khi triển khai",
+      mod_b2: "<span>Xác Minh</span> — Nhà cung cấp và đối tác đều được thẩm định",
+      mod_b3: "<span>Chứng Từ Đầy Đủ</span> — Hồ sơ tuân thủ minh bạch xuyên suốt",
+      mod_b4: "<span>Minh Bạch</span> — Điều khoản thương mại rõ ràng, không chi phí ẩn",
+      mod_b5: "<span>Trách Nhiệm</span> — Cam kết tiến độ giao hàng và lịch tàu",
+      cnt_eyebrow: "Liên Hệ", cnt_title: "Gửi Yêu Cầu Thu Mua<br>Hoặc Báo Giá",
+      cnt_body: "Dù bạn cần thu mua thương mại (giấy photo, gạch ốp lát, vật tư công nghiệp) hay cung ứng thực phẩm tàu biển tại Vũng Tàu, Cái Mép hoặc TP. Hồ Chí Minh, đội ngũ chúng tôi luôn sẵn sàng hỗ trợ.",
+      cnt_hq_label: "Trụ Sở Chính",
+      cnt_hq_val: "CÔNG TY TNHH PROCUREON GLOBAL TRADE SERVICES<br>110/20/14 Đường số 30, Phường An Nhơn,<br>Thành phố Hồ Chí Minh, Việt Nam",
+      cnt_email_label: "Email", cnt_desk_label: "Kết Nối Nhanh & Hồ Sơ", btn_wa: "Nhắn Tin WhatsApp",
+      f_name: "Họ và Tên", f_company: "Tên Công Ty / Tên Tàu", f_email: "Địa Chỉ Email", f_div: "Mảng Dịch Vụ / Sản Phẩm", f_req: "Chi Tiết Yêu Cầu", f_submit: "Gửi Yêu Cầu",
+      ph_name: "Họ tên của bạn", ph_company: "Tên công ty hoặc tên tàu", ph_email: "ten@congty.com",
+      ph_req: "Mô tả chi tiết yêu cầu (VD: số lượng giấy A4 80 GSM, kích thước gạch, hoặc danh mục thực phẩm tàu biển & ETA).",
+      opt_default: "Chọn mảng dịch vụ / sản phẩm", opt_paper: "Giấy Photocopy & Văn Phòng Phẩm", opt_tiles: "Gạch Men & Gạch Porcelain",
+      opt_ind: "Bao Bì, Kim Khí & Vật Tư Công Nghiệp", opt_chandling: "Cung Ứng Thực Phẩm Tàu Biển",
+      opt_partner: "Hợp Tác Kinh Doanh / Liên Hệ Chung",
+      footer_tag: "Thương Mại B2B & Cung Ứng Thực Phẩm Tàu Biển. Tuân Thủ Pháp Lý Tuyệt Đối.",
+      footer_copy: "© 2026 Công ty TNHH Procureon Global Trade Services. Bảo lưu mọi quyền."
+    }
+  };
+
+  function setLanguage(lang) {
+    currentLang = lang;
+    document.documentElement.lang = lang;
+    const dict = translations[lang];
+
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const key = el.getAttribute('data-i18n');
+      if (dict[key]) el.textContent = dict[key];
+    });
+    document.querySelectorAll('[data-i18n-html]').forEach(el => {
+      const key = el.getAttribute('data-i18n-html');
+      if (dict[key]) el.innerHTML = dict[key];
+    });
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+      const key = el.getAttribute('data-i18n-placeholder');
+      if (dict[key]) el.setAttribute('placeholder', dict[key]);
+    });
+
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+    });
+  }
+
+  document.querySelectorAll('.lang-btn').forEach(btn => {
+    btn.addEventListener('click', () => setLanguage(btn.getAttribute('data-lang')));
+  });
+
+  // ─── DOWNLOADABLE COMPANY PROFILE / BROCHURE ─────────
+  function downloadBrochure() {
+    const isVi = currentLang === 'vi';
+    const win = window.open('', '_blank', 'width=900,height=1000');
+    if (!win) {
+      alert(isVi ? 'Vui lòng cho phép mở cửa sổ bật lên để tải Hồ sơ năng lực.' : 'Please allow pop-ups to view and save the Company Profile PDF.');
+      return;
+    }
+
+    const html = `<!DOCTYPE html>
+<html lang="${currentLang}">
+<head>
+<meta charset="UTF-8" />
+<title>Procureon Global — ${isVi ? 'Hồ Sơ Năng Lực' : 'Company Profile'}</title>
+<style>
+  body { font-family: Arial, sans-serif; color: #0F2B46; margin: 0; padding: 36px; line-height: 1.6; }
+  .header { border-bottom: 3px solid #E3A93B; padding-bottom: 18px; margin-bottom: 24px; display: flex; justify-content: space-between; align-items: flex-end; }
+  .brand { font-size: 26px; font-weight: 800; letter-spacing: 1px; color: #0F2B46; }
+  .brand span { color: #C58B1E; }
+  .meta { font-size: 12px; color: #4A6075; text-align: right; }
+  h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 1.5px; color: #C58B1E; margin: 22px 0 8px; border-bottom: 1px solid #E2E8F0; padding-bottom: 4px; }
+  p { font-size: 13px; margin: 0 0 10px; color: #1E293B; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 10px; }
+  .box { background: #F8FAFC; border-left: 3px solid #0F2B46; padding: 12px 14px; }
+  .box strong { display: block; font-size: 13px; margin-bottom: 4px; color: #0F2B46; }
+  ul { margin: 6px 0 0 18px; padding: 0; font-size: 12.5px; color: #1E293B; }
+  li { margin-bottom: 4px; }
+  .footer { margin-top: 30px; padding-top: 14px; border-top: 1px solid #CBD5E1; font-size: 11.5px; color: #475569; display: flex; justify-content: space-between; }
+  @media print { body { padding: 18px; } }
+</style>
+</head>
+<body>
+  <div class="header">
+    <div>
+      <div class="brand">PROCUREON <span>GLOBAL</span></div>
+      <div style="font-size:12px;color:#475569;margin-top:4px;">${isVi ? 'CÔNG TY TNHH PROCUREON GLOBAL TRADE SERVICES' : 'PROCUREON GLOBAL TRADE SERVICES COMPANY LIMITED'}</div>
+    </div>
+    <div class="meta">
+      <div>${isVi ? 'Mã số doanh nghiệp' : 'Enterprise Code'}: 0319629314</div>
+      <div>info@procureonglobal.com | +91 983 4966 718</div>
+    </div>
+  </div>
+
+  <h2>${isVi ? '1. Tổng Quan Doanh Nghiệp' : '1. Corporate Overview'}</h2>
+  <p>${isVi
+    ? 'Công ty TNHH Procureon Global Trade Services đặt trụ sở tại TP. Hồ Chí Minh, Việt Nam, hoạt động trong hai lĩnh vực chính: thương mại & thu mua B2B xuyên biên giới (hành lang ASEAN – Ấn Độ) và cung ứng thực phẩm, hàng miễn thuế cho tàu biển tại các cảng trọng điểm của Việt Nam.'
+    : 'Headquartered in Ho Chi Minh City, Vietnam, Procureon Global Trade Services Co., Ltd. operates across two synergistic divisions: structured B2B cross-border trade & sourcing (ASEAN–India corridors) and ship chandling & provisions supply across Vietnam.'}</p>
+
+  <h2>${isVi ? '2. Danh Mục Sản Phẩm Chủ Lực (6 Nhóm Ngành)' : '2. Core Product Portfolio (6 Sectors)'}</h2>
+  <div class="grid">
+    <div class="box">
+      <strong>${isVi ? 'Thương Mại Công Nghiệp & Xây Dựng' : 'Industrial & Commercial Trade'}</strong>
+      <ul>
+        <li>${isVi ? 'Giấy In & Giấy Photocopy (A4/A3, 70–80 GSM, nguyên container)' : 'Photocopier & Office Paper (A4/A3, 70–80 GSM, bulk & FCL)'}</li>
+        <li>${isVi ? 'Gạch Men & Gạch Porcelain (GVT/PGVT, ốp tường & lát nền)' : 'Ceramic & Porcelain Tiles (GVT/PGVT, floor & wall series)'}</li>
+        <li>${isVi ? 'Vật Liệu Đóng Gói (thùng carton, màng PE, bao FIBC)' : 'Packaging Materials (cartons, stretch films, FIBC bags)'}</li>
+        <li>${isVi ? 'Kim Khí Công Nghiệp (bu lông, van, phụ kiện ống, vòng bi)' : 'Industrial Hardware (fasteners, valves, fittings, bearings)'}</li>
+        <li>${isVi ? 'Vật Tư Tiêu Hao (đá mài, vật tư hàn, keo, PPE)' : 'Industrial Consumables (abrasives, welding, adhesives, PPE)'}</li>
+      </ul>
+    </div>
+    <div class="box">
+      <strong>${isVi ? 'Cung Ứng Thực Phẩm Tàu Biển' : 'Ship Chandling & Provisions'}</strong>
+      <ul>
+        <li>${isVi ? 'Rau củ quả tươi, thịt, hải sản & sữa' : 'Fresh produce, meats, seafood & dairy'}</li>
+        <li>${isVi ? 'Thực phẩm khô, gạo, gia vị & đồ uống' : 'Dry groceries, rice, spices & beverages'}</li>
+        <li>${isVi ? 'Vật tư nhà bếp & nhu yếu phẩm thuyền viên' : 'Galley supplies & crew welfare stores'}</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>${isVi ? '3. Phạm Vi Cảng Phục Vụ Tại Việt Nam' : '3. Vietnam Port & Anchorage Coverage'}</h2>
+  <p>${isVi
+    ? 'Khu neo đậu Vũng Tàu • Cụm cảng nước sâu Cái Mép – Thị Vải • Cảng Cát Lái (TP. HCM) • Cảng Sài Gòn – Hiệp Phước.'
+    : 'Vung Tau Anchorage • Cai Mep – Thi Vai Deep-Water Port Complex • Cat Lai Port (HCMC) • Saigon – Hiep Phuoc Port.'}</p>
+
+  <div class="footer">
+    <div>110/20/14 Đường số 30, Phường An Nhơn, TP. Hồ Chí Minh, Việt Nam</div>
+    <div>procureonglobal.com</div>
+  </div>
+  <script>window.onload = function() { window.print(); };<\/script>
+</body>
+</html>`;
+
+    win.document.open();
+    win.document.write(html);
+    win.document.close();
   }
 </script>
- <!-- FLOATING WHATSAPP BUTTON -->
-<a href="https://wa.me/919834966718?text=Hello%20Procureon%20Global%20I%20am%20interested%20in%20your%20services"
+
+<!-- FLOATING WHATSAPP BUTTON -->
+<a href="https://wa.me/919834966718?text=Hello%20Procureon%20Global%2C%20I%20would%20like%20to%20enquire%20about%20your%20trade%20or%20ship%20provisions%20services."
    target="_blank"
    rel="noopener noreferrer"
-   style="position:fixed; bottom:20px; right:20px; background:#1f3824; border:1px solid rgba(37,211,102,0.4); color:#25D366; padding:14px 18px; border-radius:50px; text-decoration:none; font-weight:600; box-shadow:0 4px 12px rgba(0,0,0,0.3); z-index:999;">
+   style="position:fixed; bottom:20px; right:20px; background:#1f3824; border:1px solid rgba(37,211,102,0.4); color:#25D366; padding:14px 18px; border-radius:50px; text-decoration:none; font-weight:600; font-size:0.82rem; box-shadow:0 4px 12px rgba(0,0,0,0.35); z-index:999;">
    Chat on WhatsApp
 </a>
+
 </body>
 </html>
