@@ -6,7 +6,7 @@ client = genai.Client()
 
 # Ask Gemini to generate the updated content
 response = client.models.generate_content(
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash-lite",
     contents="Write a short, 2-sentence daily motivational quote formatted in simple HTML <p> tags.",
 )
 
