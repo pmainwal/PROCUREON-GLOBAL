@@ -466,6 +466,56 @@
     line-height: 1.65;
   }
 
+  /* ─── DAILY MARKET BRIEF CARD ───────────────────────── */
+  .market-brief-card {
+    margin-top: 1.5rem;
+    padding: 1.6rem 2.2rem;
+    border: 1px solid rgba(227,169,59,0.28);
+    background: rgba(10,14,24,0.78);
+    backdrop-filter: blur(8px);
+  }
+  .market-brief-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 0.85rem;
+    flex-wrap: wrap;
+  }
+  .market-brief-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--gold);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+  }
+  .market-brief-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #25D366;
+    display: inline-block;
+  }
+  .market-brief-date {
+    font-size: 0.72rem;
+    color: var(--muted);
+    letter-spacing: 0.08em;
+  }
+  .market-brief-list {
+    margin-left: 1.15rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    color: var(--white);
+    font-size: 0.86rem;
+    font-weight: 300;
+    line-height: 1.6;
+  }
+
   /* ─── PRODUCTS ─────────────────────────────────────────── */
   #products {
     position: relative;
@@ -1117,6 +1167,22 @@
     </div>
     <a href="#contact" class="btn-outline" data-i18n="banner_btn">Request Port Quote</a>
   </div>
+
+  <!-- DAILY MARKET & PORT BRIEF (LIVE FROM data/market-brief.json) -->
+  <div id="market-brief-card" class="market-brief-card fade-in">
+    <div class="market-brief-header">
+      <div class="market-brief-title">
+        <span class="market-brief-dot" aria-hidden="true"></span>
+        <span id="brief-title">Daily Trade &amp; Port Brief</span>
+      </div>
+      <div class="market-brief-date" id="brief-date">Loading...</div>
+    </div>
+    <ul class="market-brief-list" id="brief-list">
+      <li>ASEAN–India trade: Monitor container schedule reliability and mill lead times for A4 70–80 GSM copy paper and GVT/PGVT tile shipments.</li>
+      <li>Vung Tau Anchorage &amp; Cai Mep–Thi Vai: Confirm pilot boarding windows and berth ETAs ahead of vessel provisioning calls.</li>
+      <li>Cat Lai (HCMC): Account for peak-hour gate/barge cutoffs when scheduling inland pickup from An Nhon.</li>
+    </ul>
+  </div>
 </section>
 
 <!-- PRODUCTS -->
@@ -1478,6 +1544,22 @@
     });
   });
 
+  // ─── DAILY MARKET & PORT BRIEF LOADER ────────────────
+  let cachedBrief = null;
+  function renderMarketBrief() {
+    if (!cachedBrief) return;
+    const isVi = currentLang === 'vi';
+    const items = isVi ? (cachedBrief.bullets_vi || cachedBrief.bullets_en) : cachedBrief.bullets_en;
+    const titleEl = document.getElementById('brief-title');
+    const dateEl = document.getElementById('brief-date');
+    const listEl = document.getElementById('brief-list');
+    if (titleEl) titleEl.textContent = isVi ? 'Bản Tin Thương Mại & Cảng Hàng Ngày' : 'Daily Trade & Port Brief';
+    if (dateEl) dateEl.textContent = cachedBrief.updated_at ? `Updated: ${cachedBrief.updated_at}` : '';
+    if (listEl && Array.isArray(items) && items.length > 0) {
+      listEl.innerHTML = items.map(text => `<li>${text}</li>`).join('');
+    }
+  }
+
   // ─── LANGUAGE DICTIONARY (EN / VI) ───────────────────
   let currentLang = 'en';
   const translations = {
@@ -1678,11 +1760,27 @@
     document.querySelectorAll('.lang-btn').forEach(btn => {
       btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
     });
+
+    renderMarketBrief();
   }
 
   document.querySelectorAll('.lang-btn').forEach(btn => {
     btn.addEventListener('click', () => setLanguage(btn.getAttribute('data-lang')));
   });
+
+  // Load latest brief from GitHub Actions output
+  fetch('data/market-brief.json')
+    .then(r => r.ok ? r.json() : null)
+    .then(d => {
+      if (d) {
+        cachedBrief = d;
+        renderMarketBrief();
+      }
+    })
+    .catch(() => {
+      const dateEl = document.getElementById('brief-date');
+      if (dateEl) dateEl.textContent = '';
+    });
 
   // ─── DOWNLOADABLE COMPANY PROFILE / BROCHURE ─────────
   function downloadBrochure() {
